@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>io.github.keshavd.nommo-thx.virtual-driver</string>
+    <key>CFBundleExecutable</key>
+    <string>NommoTHXVirtualDevice</string>
+    <key>CFBundleName</key>
+    <string>Nommo THX Virtual Audio</string>
+    <key>CFBundlePackageType</key>
+    <string>BNDL</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFPlugInFactories</key>
+    <dict>
+        <key>0BC632A8-4D78-4228-AD01-722D9179DC4E</key>
+        <string>NommoVirtualDeviceFactory</string>
+    </dict>
+    <key>CFPlugInTypes</key>
+    <dict>
+        <key>443ABAB8-E7B3-491A-B985-BEB9187030DB</key>
+        <array>
+            <string>0BC632A8-4D78-4228-AD01-722D9179DC4E</string>
+        </array>
+    </dict>
+    <key>CFPlugInDynamicRegistration</key>
+    <string>NO</string>
+</dict>
+</plist>

@@ -4,6 +4,8 @@ The acceptance test is playback on macOS processed by the original THX engine wi
 
 **Status.** The original x64 THX v3.2.6.0 DLL runs offline with the generic profile through `thx::Spatial::process`. Native ARM64 reproduces modes 13, 14 and 15 with byte-identical stereo PCM on the reference probes. It also reproduces the generic mode 11 cached renderer, including its direct HRTF and aggregate room paths, on stereo, 5.1 and 7.1 probes at 48 kHz. Linux ARM64 tests measured a maximum mode 11 sample error of `1.50e-7` against the original DLL. The macOS Accelerate backend can supply the Core Audio bridge and awaits a macOS build and playback test. The reference profile and its locally prepared asset files stay outside Git. [Native analysis](evidence/native-spatial.md) · [Mode 11 renderer and test instructions](evidence/vsimpl-cached.md)
 
+The macOS app, Audio Unit, virtual output, and test package build are described in the [macOS build and installation guide](macos/README.md).
+
 ## Official distribution and provenance
 
 The public Synapse 4 bootstrapper is a signed PE32 self-extracting archive. The embedded `InstallerConfiguration.xml` points to `discovery3.razerapi.com` and `manifest3.razerapi.com`. The production request is `GET /api/v1/endpoints`. Its response selected `prod` with the public release identifier `fGWFx8cI`. The earlier `/prod` request returned HTTP 503. The correct discovery and Windows product manifest requests both returned HTTP 200. [Razer Synapse download](https://www.razer.com/synapse-4)
