@@ -1,0 +1,4251 @@
+[
+  {
+    "bytes": 8266152,
+    "delay_imports": {},
+    "exported_clsids": {
+      "CLSID_VSOutAPOMFXHost": "68650828-ca0f-4196-9096-5f50931af10a",
+      "CLSID_VSOutAPOMFXOffload": "e6769b7d-b58f-45ca-b6f2-964b83edcb76",
+      "CLSID_VSOutAPOSFXHost": "c792e395-bd30-472d-9a2f-2783d7faf812",
+      "CLSID_VSOutAPOSFXOffload": "db605787-5a21-4a87-aab3-b0c2df66f586"
+    },
+    "exports": [
+      {
+        "forwarder": null,
+        "name": "??0?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAA@XZ",
+        "ordinal": 1,
+        "rva": "0x20f80"
+      },
+      {
+        "forwarder": null,
+        "name": "??0CVSOutAPOMFXBase@@QEAA@AEBV?$CRegAPOProperties@$00@@_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "ordinal": 2,
+        "rva": "0x39e60"
+      },
+      {
+        "forwarder": null,
+        "name": "??0CVSOutAPOMFXHost@@QEAA@XZ",
+        "ordinal": 3,
+        "rva": "0x3acb0"
+      },
+      {
+        "forwarder": null,
+        "name": "??0CVSOutAPOMFXOffload@@QEAA@XZ",
+        "ordinal": 4,
+        "rva": "0x3adc0"
+      },
+      {
+        "forwarder": null,
+        "name": "??0CVSOutAPOSFXBase@@QEAA@AEBV?$CRegAPOProperties@$00@@_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "ordinal": 5,
+        "rva": "0x58850"
+      },
+      {
+        "forwarder": null,
+        "name": "??0CVSOutAPOSFXHost@@QEAA@XZ",
+        "ordinal": 6,
+        "rva": "0x58a80"
+      },
+      {
+        "forwarder": null,
+        "name": "??0CVSOutAPOSFXOffload@@QEAA@XZ",
+        "ordinal": 7,
+        "rva": "0x58b90"
+      },
+      {
+        "forwarder": null,
+        "name": "??0Room@thx@@AEAA@W4type@01@AEAY02$$CBMAEAY05$$CBM@Z",
+        "ordinal": 8,
+        "rva": "0x20b040"
+      },
+      {
+        "forwarder": null,
+        "name": "??0Room@thx@@QEAA@AEBU01@@Z",
+        "ordinal": 9,
+        "rva": "0x20b920"
+      },
+      {
+        "forwarder": null,
+        "name": "??0Room@thx@@QEAA@AEBV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@AEBV?$array@M$02@3@AEBV?$array@M$05@3@@Z",
+        "ordinal": 10,
+        "rva": "0x20bf00"
+      },
+      {
+        "forwarder": null,
+        "name": "??0Spatial@thx@@QEAA@W4ListeningMode@01@_KQEBUEmitterConfiguration@1@21_NQEBDAEBURoom@1@AEBVEngineSpecific@spatial@1@@Z",
+        "ordinal": 11,
+        "rva": "0x214420"
+      },
+      {
+        "forwarder": null,
+        "name": "??0Spatial@thx@@QEAA@W4ListeningMode@01@_KQEBUEmitterConfiguration@1@21_NQEBE1AEBURoom@1@AEBVEngineSpecific@spatial@1@@Z",
+        "ordinal": 12,
+        "rva": "0x214870"
+      },
+      {
+        "forwarder": null,
+        "name": "??0Upmix2p0_5p1@thx@@QEAA@_K0@Z",
+        "ordinal": 13,
+        "rva": "0x23f3d0"
+      },
+      {
+        "forwarder": null,
+        "name": "??1?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAA@XZ",
+        "ordinal": 14,
+        "rva": "0x21350"
+      },
+      {
+        "forwarder": null,
+        "name": "??1CVSOutAPOMFXBase@@UEAA@XZ",
+        "ordinal": 15,
+        "rva": "0x3cd80"
+      },
+      {
+        "forwarder": null,
+        "name": "??1CVSOutAPOMFXHost@@UEAA@XZ",
+        "ordinal": 16,
+        "rva": "0x3d150"
+      },
+      {
+        "forwarder": null,
+        "name": "??1CVSOutAPOMFXOffload@@UEAA@XZ",
+        "ordinal": 17,
+        "rva": "0x3d1c0"
+      },
+      {
+        "forwarder": null,
+        "name": "??1CVSOutAPOSFXBase@@UEAA@XZ",
+        "ordinal": 18,
+        "rva": "0x58ca0"
+      },
+      {
+        "forwarder": null,
+        "name": "??1CVSOutAPOSFXHost@@UEAA@XZ",
+        "ordinal": 19,
+        "rva": "0x58ee0"
+      },
+      {
+        "forwarder": null,
+        "name": "??1CVSOutAPOSFXOffload@@UEAA@XZ",
+        "ordinal": 20,
+        "rva": "0x58f50"
+      },
+      {
+        "forwarder": null,
+        "name": "??1Room@thx@@QEAA@XZ",
+        "ordinal": 21,
+        "rva": "0x20c600"
+      },
+      {
+        "forwarder": null,
+        "name": "??1Spatial@thx@@QEAA@XZ",
+        "ordinal": 22,
+        "rva": "0x21def0"
+      },
+      {
+        "forwarder": null,
+        "name": "??1Upmix2p0_5p1@thx@@QEAA@XZ",
+        "ordinal": 23,
+        "rva": "0x23f5a0"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@QEAAAEAV01@$$QEAV01@@Z",
+        "ordinal": 24,
+        "rva": "0x215d0"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@QEAAAEAV01@AEBV01@@Z",
+        "ordinal": 25,
+        "rva": "0x215e0"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@QEAAAEAV01@$$QEAV01@@Z",
+        "ordinal": 26,
+        "rva": "0x215f0"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@QEAAAEAV01@AEBV01@@Z",
+        "ordinal": 27,
+        "rva": "0x21600"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@QEAAAEAV01@$$QEAV01@@Z",
+        "ordinal": 28,
+        "rva": "0x21610"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@QEAAAEAV01@AEBV01@@Z",
+        "ordinal": 29,
+        "rva": "0x21620"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@QEAAAEAV01@$$QEAV01@@Z",
+        "ordinal": 30,
+        "rva": "0x21630"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@QEAAAEAV01@AEBV01@@Z",
+        "ordinal": 31,
+        "rva": "0x21640"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAAEAV01@AEBV01@@Z",
+        "ordinal": 32,
+        "rva": "0x21650"
+      },
+      {
+        "forwarder": null,
+        "name": "??4Room@thx@@QEAAAEAU01@AEBU01@@Z",
+        "ordinal": 33,
+        "rva": "0x20c610"
+      },
+      {
+        "forwarder": null,
+        "name": "??4THXSpatialInternalDefaults@@QEAAAEAU0@$$QEAU0@@Z",
+        "ordinal": 34,
+        "rva": "0x21fb80"
+      },
+      {
+        "forwarder": null,
+        "name": "??4THXSpatialInternalDefaults@@QEAAAEAU0@AEBU0@@Z",
+        "ordinal": 35,
+        "rva": "0x21fda0"
+      },
+      {
+        "forwarder": null,
+        "name": "??4THXSpatialVisiExtendedProperties@@QEAAAEAU0@$$QEAU0@@Z",
+        "ordinal": 36,
+        "rva": "0x21fe10"
+      },
+      {
+        "forwarder": null,
+        "name": "??4THXSpatialVisiExtendedProperties@@QEAAAEAU0@AEBU0@@Z",
+        "ordinal": 37,
+        "rva": "0x21fe30"
+      },
+      {
+        "forwarder": null,
+        "name": "??4THXSpatialVisiReverbTail@@QEAAAEAU0@$$QEAU0@@Z",
+        "ordinal": 38,
+        "rva": "0x21fe50"
+      },
+      {
+        "forwarder": null,
+        "name": "??4THXSpatialVisiReverbTail@@QEAAAEAU0@AEBU0@@Z",
+        "ordinal": 39,
+        "rva": "0x21fe70"
+      },
+      {
+        "forwarder": null,
+        "name": "??6thx@@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@AEAV12@AEBURoom@0@@Z",
+        "ordinal": 40,
+        "rva": "0x20cff0"
+      },
+      {
+        "forwarder": null,
+        "name": "??6thx@@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@AEAV12@AEBVSpatial@0@@Z",
+        "ordinal": 41,
+        "rva": "0x220e60"
+      },
+      {
+        "forwarder": null,
+        "name": "??6thx@@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@AEAV12@W4DeviceOrientation@Spatial@0@@Z",
+        "ordinal": 42,
+        "rva": "0x221080"
+      },
+      {
+        "forwarder": null,
+        "name": "??6thx@@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@AEAV12@W4ListeningMode@Spatial@0@@Z",
+        "ordinal": 43,
+        "rva": "0x221200"
+      },
+      {
+        "forwarder": null,
+        "name": "??6thx@@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@AEAV12@W4type@Room@0@@Z",
+        "ordinal": 44,
+        "rva": "0x20d190"
+      },
+      {
+        "forwarder": null,
+        "name": "??8thx@@YA_NAEBURoom@0@0@Z",
+        "ordinal": 45,
+        "rva": "0x20d3d0"
+      },
+      {
+        "forwarder": null,
+        "name": "??9thx@@YA_NAEBURoom@0@0@Z",
+        "ordinal": 46,
+        "rva": "0x20d4d0"
+      },
+      {
+        "forwarder": null,
+        "name": "??MRoom@thx@@QEBA_NAEBU01@@Z",
+        "ordinal": 47,
+        "rva": "0x20d5d0"
+      },
+      {
+        "forwarder": null,
+        "name": "??RUpmix2p0_5p1@thx@@QEAA?AV?$vector@V?$vector@MV?$allocator@M@std@@@std@@V?$allocator@V?$vector@MV?$allocator@M@std@@@std@@@2@@std@@AEBV23@@Z",
+        "ordinal": 48,
+        "rva": "0x240810"
+      },
+      {
+        "forwarder": null,
+        "name": "??RUpmix2p0_5p1@thx@@QEAAPEAPEAMPEAPEAM0@Z",
+        "ordinal": 49,
+        "rva": "0x240830"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXBase@@6B@",
+        "ordinal": 50,
+        "rva": "0x7a6480"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXBase@@6BIAudioProcessingObject@@@",
+        "ordinal": 51,
+        "rva": "0x7a63a8"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXBase@@6BIAudioProcessingObjectConfiguration@@@",
+        "ordinal": 52,
+        "rva": "0x7a6450"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXBase@@6BIAudioProcessingObjectRT@@@",
+        "ordinal": 53,
+        "rva": "0x7a6418"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXHost@@6BCVSOutAPOMFXBase@@@",
+        "ordinal": 54,
+        "rva": "0x7a6590"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXHost@@6BIAudioProcessingObject@@@",
+        "ordinal": 55,
+        "rva": "0x7a64b8"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXHost@@6BIAudioProcessingObjectConfiguration@@@",
+        "ordinal": 56,
+        "rva": "0x7a6560"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXHost@@6BIAudioProcessingObjectRT@@@",
+        "ordinal": 57,
+        "rva": "0x7a6528"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXHost@@6BIVSOutAPOMFXHost@@@",
+        "ordinal": 58,
+        "rva": "0x7a65c8"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXOffload@@6BCVSOutAPOMFXBase@@@",
+        "ordinal": 59,
+        "rva": "0x7a66c0"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXOffload@@6BIAudioProcessingObject@@@",
+        "ordinal": 60,
+        "rva": "0x7a65e8"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXOffload@@6BIAudioProcessingObjectConfiguration@@@",
+        "ordinal": 61,
+        "rva": "0x7a6690"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXOffload@@6BIAudioProcessingObjectRT@@@",
+        "ordinal": 62,
+        "rva": "0x7a6658"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOMFXOffload@@6BIVSOutAPOMFXOffload@@@",
+        "ordinal": 63,
+        "rva": "0x7a66f8"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXBase@@6B@",
+        "ordinal": 64,
+        "rva": "0x7a67f0"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXBase@@6BIAudioProcessingObject@@@",
+        "ordinal": 65,
+        "rva": "0x7a6718"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXBase@@6BIAudioProcessingObjectConfiguration@@@",
+        "ordinal": 66,
+        "rva": "0x7a67c0"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXBase@@6BIAudioProcessingObjectRT@@@",
+        "ordinal": 67,
+        "rva": "0x7a6788"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXHost@@6BCVSOutAPOSFXBase@@@",
+        "ordinal": 68,
+        "rva": "0x7a68f0"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXHost@@6BIAudioProcessingObject@@@",
+        "ordinal": 69,
+        "rva": "0x7a6818"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXHost@@6BIAudioProcessingObjectConfiguration@@@",
+        "ordinal": 70,
+        "rva": "0x7a68c0"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXHost@@6BIAudioProcessingObjectRT@@@",
+        "ordinal": 71,
+        "rva": "0x7a6888"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXHost@@6BIVSOutAPOSFXHost@@@",
+        "ordinal": 72,
+        "rva": "0x7a6918"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXOffload@@6BCVSOutAPOSFXBase@@@",
+        "ordinal": 73,
+        "rva": "0x7a6a10"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXOffload@@6BIAudioProcessingObject@@@",
+        "ordinal": 74,
+        "rva": "0x7a6938"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXOffload@@6BIAudioProcessingObjectConfiguration@@@",
+        "ordinal": 75,
+        "rva": "0x7a69e0"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXOffload@@6BIAudioProcessingObjectRT@@@",
+        "ordinal": 76,
+        "rva": "0x7a69a8"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSOutAPOSFXOffload@@6BIVSOutAPOSFXOffload@@@",
+        "ordinal": 77,
+        "rva": "0x7a6a38"
+      },
+      {
+        "forwarder": null,
+        "name": "?APOProcess@CVSOutAPOMFXBase@@UEAAXIPEAPEAUAPO_CONNECTION_PROPERTY@@I0@Z",
+        "ordinal": 78,
+        "rva": "0x503950"
+      },
+      {
+        "forwarder": null,
+        "name": "?APOProcess@CVSOutAPOSFXBase@@UEAAXIPEAPEAUAPO_CONNECTION_PROPERTY@@I0@Z",
+        "ordinal": 79,
+        "rva": "0x5059f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?AsynchronousEventLoop@CVSOutAPOMFXBase@@AEAAXXZ",
+        "ordinal": 80,
+        "rva": "0x3f610"
+      },
+      {
+        "forwarder": null,
+        "name": "?ConnectMixerBypass@CVSOutAPOMFXBase@@QEAA?AUpointer_type@MixerBypassConnection@thx@@III@Z",
+        "ordinal": 81,
+        "rva": "0x44ae0"
+      },
+      {
+        "forwarder": null,
+        "name": "?ConnectMixerBypass@CVSOutAPOSFXBase@@AEAAXXZ",
+        "ordinal": 82,
+        "rva": "0x59250"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@SAJIAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 83,
+        "rva": "0x23f50"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@SAJIKPEB_WAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 84,
+        "rva": "0x23f80"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@SAJPEBDAEBU_GUID@@J@Z",
+        "ordinal": 85,
+        "rva": "0x23fc0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@SAJPEBDK0AEBU_GUID@@J@Z",
+        "ordinal": 86,
+        "rva": "0x23ff0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@SAJPEB_WAEBU_GUID@@J@Z",
+        "ordinal": 87,
+        "rva": "0x24020"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@SAJPEB_WK0AEBU_GUID@@J@Z",
+        "ordinal": 88,
+        "rva": "0x24060"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@SAJIAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 89,
+        "rva": "0x240a0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@SAJIKPEB_WAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 90,
+        "rva": "0x240d0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@SAJPEBDAEBU_GUID@@J@Z",
+        "ordinal": 91,
+        "rva": "0x24110"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@SAJPEBDK0AEBU_GUID@@J@Z",
+        "ordinal": 92,
+        "rva": "0x24140"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@SAJPEB_WAEBU_GUID@@J@Z",
+        "ordinal": 93,
+        "rva": "0x24170"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@SAJPEB_WK0AEBU_GUID@@J@Z",
+        "ordinal": 94,
+        "rva": "0x241b0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@SAJIAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 95,
+        "rva": "0x241f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@SAJIKPEB_WAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 96,
+        "rva": "0x24220"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@SAJPEBDAEBU_GUID@@J@Z",
+        "ordinal": 97,
+        "rva": "0x24260"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@SAJPEBDK0AEBU_GUID@@J@Z",
+        "ordinal": 98,
+        "rva": "0x24290"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@SAJPEB_WAEBU_GUID@@J@Z",
+        "ordinal": 99,
+        "rva": "0x242c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@SAJPEB_WK0AEBU_GUID@@J@Z",
+        "ordinal": 100,
+        "rva": "0x24300"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@SAJIAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 101,
+        "rva": "0x24340"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@SAJIKPEB_WAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 102,
+        "rva": "0x24370"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@SAJPEBDAEBU_GUID@@J@Z",
+        "ordinal": 103,
+        "rva": "0x243b0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@SAJPEBDK0AEBU_GUID@@J@Z",
+        "ordinal": 104,
+        "rva": "0x243e0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@SAJPEB_WAEBU_GUID@@J@Z",
+        "ordinal": 105,
+        "rva": "0x24410"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@SAJPEB_WK0AEBU_GUID@@J@Z",
+        "ordinal": 106,
+        "rva": "0x24450"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetControllableSystemEffectsList@CVSOutAPOMFXBase@@UEAAJPEAPEAUAUDIO_SYSTEMEFFECT@@PEAIPEAX@Z",
+        "ordinal": 107,
+        "rva": "0x38670"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetEffectsList@CVSOutAPOMFXBase@@UEAAJPEAPEAU_GUID@@PEAIPEAX@Z",
+        "ordinal": 108,
+        "rva": "0x38490"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetEffectsList@CVSOutAPOSFXBase@@UEAAJPEAPEAU_GUID@@PEAIPEAX@Z",
+        "ordinal": 109,
+        "rva": "0x58660"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetHRTFData@CVSOutAPOMFXBase@@AEAA_NXZ",
+        "ordinal": 110,
+        "rva": "0x46fa0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetLatency@CVSOutAPOMFXBase@@UEAAJPEA_J@Z",
+        "ordinal": 111,
+        "rva": "0x2a7f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetLatency@CVSOutAPOSFXBase@@UEAAJPEA_J@Z",
+        "ordinal": 112,
+        "rva": "0x51570"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectCLSID@?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@SAAEBU_GUID@@XZ",
+        "ordinal": 113,
+        "rva": "0x24be0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectCLSID@?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@SAAEBU_GUID@@XZ",
+        "ordinal": 114,
+        "rva": "0x24bf0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectCLSID@?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@SAAEBU_GUID@@XZ",
+        "ordinal": 115,
+        "rva": "0x24c00"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectCLSID@?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@SAAEBU_GUID@@XZ",
+        "ordinal": 116,
+        "rva": "0x24c10"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectDescription@?$CComCoClass@VCVSOutAPOMFXHost@@$1?CLSID_VSOutAPOMFXHost@@3U_GUID@@B@ATL@@SAPEB_WXZ",
+        "ordinal": 117,
+        "rva": "0x20360"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectDescription@?$CComCoClass@VCVSOutAPOMFXOffload@@$1?CLSID_VSOutAPOMFXOffload@@3U_GUID@@B@ATL@@SAPEB_WXZ",
+        "ordinal": 118,
+        "rva": "0x1e6b0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectDescription@?$CComCoClass@VCVSOutAPOSFXHost@@$1?CLSID_VSOutAPOSFXHost@@3U_GUID@@B@ATL@@SAPEB_WXZ",
+        "ordinal": 119,
+        "rva": "0x1f220"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectDescription@?$CComCoClass@VCVSOutAPOSFXOffload@@$1?CLSID_VSOutAPOSFXOffload@@3U_GUID@@B@ATL@@SAPEB_WXZ",
+        "ordinal": 120,
+        "rva": "0x1f250"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetState@CVSOutAPOMFXBase@@AEAAJAEAVState@sa@thx@@AEAV?$CComPtr@UIVSSrvTHXOutMFXAPO@@@ATL@@@Z",
+        "ordinal": 121,
+        "rva": "0x49320"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetState@CVSOutAPOMFXBase@@AEAAJAEAVState@sa@thx@@AEAV?$com_ptr_t@UIPropertyStore@@Uerr_returncode_policy@wil@@@wil@@@Z",
+        "ordinal": 122,
+        "rva": "0x4a930"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetUnknown@CVSOutAPOMFXHost@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 123,
+        "rva": "0x24ee0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetUnknown@CVSOutAPOMFXOffload@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 124,
+        "rva": "0x24ef0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetUnknown@CVSOutAPOSFXHost@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 125,
+        "rva": "0x24f00"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetUnknown@CVSOutAPOSFXOffload@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 126,
+        "rva": "0x24f10"
+      },
+      {
+        "forwarder": null,
+        "name": "?Initialize@CVSOutAPOMFXBase@@UEAAJIPEAE@Z",
+        "ordinal": 127,
+        "rva": "0x31d90"
+      },
+      {
+        "forwarder": null,
+        "name": "?Initialize@CVSOutAPOSFXBase@@UEAAJIPEAE@Z",
+        "ordinal": 128,
+        "rva": "0x549b0"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalAddRef@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAKXZ",
+        "ordinal": 129,
+        "rva": "0x253f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructAddRef@CVSOutAPOMFXHost@@QEAAXXZ",
+        "ordinal": 130,
+        "rva": "0x25400"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructAddRef@CVSOutAPOMFXOffload@@QEAAXXZ",
+        "ordinal": 131,
+        "rva": "0x25410"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructAddRef@CVSOutAPOSFXHost@@QEAAXXZ",
+        "ordinal": 132,
+        "rva": "0x25420"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructAddRef@CVSOutAPOSFXOffload@@QEAAXXZ",
+        "ordinal": 133,
+        "rva": "0x25430"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructRelease@CVSOutAPOMFXHost@@QEAAXXZ",
+        "ordinal": 134,
+        "rva": "0x25440"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructRelease@CVSOutAPOMFXOffload@@QEAAXXZ",
+        "ordinal": 135,
+        "rva": "0x25450"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructRelease@CVSOutAPOSFXHost@@QEAAXXZ",
+        "ordinal": 136,
+        "rva": "0x25460"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructRelease@CVSOutAPOSFXOffload@@QEAAXXZ",
+        "ordinal": 137,
+        "rva": "0x25470"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalRelease@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAKXZ",
+        "ordinal": 138,
+        "rva": "0x25480"
+      },
+      {
+        "forwarder": null,
+        "name": "?IsInputFormatSupported@CVSOutAPOMFXBase@@UEAAJPEAUIAudioMediaType@@0PEAPEAU2@@Z",
+        "ordinal": 139,
+        "rva": "0x36410"
+      },
+      {
+        "forwarder": null,
+        "name": "?IsInputFormatSupported@CVSOutAPOSFXBase@@UEAAJPEAUIAudioMediaType@@0PEAPEAU2@@Z",
+        "ordinal": 140,
+        "rva": "0x56620"
+      },
+      {
+        "forwarder": null,
+        "name": "?IsOutputFormatSupported@CVSOutAPOMFXBase@@UEAAJPEAUIAudioMediaType@@0PEAPEAU2@@Z",
+        "ordinal": 141,
+        "rva": "0x37470"
+      },
+      {
+        "forwarder": null,
+        "name": "?IsOutputFormatSupported@CVSOutAPOSFXBase@@UEAAJPEAUIAudioMediaType@@0PEAPEAU2@@Z",
+        "ordinal": 142,
+        "rva": "0x57640"
+      },
+      {
+        "forwarder": null,
+        "name": "?Lock@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAXXZ",
+        "ordinal": 143,
+        "rva": "0x25490"
+      },
+      {
+        "forwarder": null,
+        "name": "?LockForProcess@CVSOutAPOMFXBase@@UEAAJIPEAPEAUAPO_CONNECTION_DESCRIPTOR@@I0@Z",
+        "ordinal": 144,
+        "rva": "0x2a850"
+      },
+      {
+        "forwarder": null,
+        "name": "?LockForProcess@CVSOutAPOSFXBase@@UEAAJIPEAPEAUAPO_CONNECTION_DESCRIPTOR@@I0@Z",
+        "ordinal": 145,
+        "rva": "0x51590"
+      },
+      {
+        "forwarder": null,
+        "name": "?OnProcessingChannelCountChanged@CVSOutAPOMFXBase@@AEAAXXZ",
+        "ordinal": 146,
+        "rva": "0x4c330"
+      },
+      {
+        "forwarder": null,
+        "name": "?PersistState@CVSOutAPOMFXBase@@AEAAXAEBVState@sa@thx@@@Z",
+        "ordinal": 147,
+        "rva": "0x4cc10"
+      },
+      {
+        "forwarder": null,
+        "name": "?Process@CVSOutAPOMFXBase@@AEAAXPEAM0I@Z",
+        "ordinal": 148,
+        "rva": "0x5044e0"
+      },
+      {
+        "forwarder": null,
+        "name": "?SZ_BYPASS_CONNECTION_BATCH@CVSOutAPOMFXBase@@0_KB",
+        "ordinal": 149,
+        "rva": "0x7a6018"
+      },
+      {
+        "forwarder": null,
+        "name": "?SetAudioSystemEffectState@CVSOutAPOMFXBase@@UEAAJU_GUID@@W4AUDIO_SYSTEMEFFECT_STATE@@@Z",
+        "ordinal": 150,
+        "rva": "0x38680"
+      },
+      {
+        "forwarder": null,
+        "name": "?SetProperties@CVSOutAPOMFXBase@@AEAAXAEBVState@sa@thx@@@Z",
+        "ordinal": 151,
+        "rva": "0x4de40"
+      },
+      {
+        "forwarder": null,
+        "name": "?SpawnAsynchronousEventThread@CVSOutAPOMFXBase@@CAKPEAX@Z",
+        "ordinal": 152,
+        "rva": "0x28530"
+      },
+      {
+        "forwarder": null,
+        "name": "?THX_MIXERBYPASS_INDEX_SENTINEL_INTERVAL_BLOCKS_MAX@CVSOutAPOMFXBase@@0_KB",
+        "ordinal": 153,
+        "rva": "0x7a6010"
+      },
+      {
+        "forwarder": null,
+        "name": "?THX_MIXERBYPASS_INDEX_SENTINEL_INTERVAL_BLOCKS_MIN@CVSOutAPOMFXBase@@0_KB",
+        "ordinal": 154,
+        "rva": "0x7a6008"
+      },
+      {
+        "forwarder": null,
+        "name": "?Unlock@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAXXZ",
+        "ordinal": 155,
+        "rva": "0x28c30"
+      },
+      {
+        "forwarder": null,
+        "name": "?UnlockForProcess@CVSOutAPOMFXBase@@UEAAJXZ",
+        "ordinal": 156,
+        "rva": "0x2fd70"
+      },
+      {
+        "forwarder": null,
+        "name": "?UnlockForProcess@CVSOutAPOSFXBase@@UEAAJXZ",
+        "ordinal": 157,
+        "rva": "0x543c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?UpdateFromProperties@CVSOutAPOMFXBase@@AEAAXXZ",
+        "ordinal": 158,
+        "rva": "0x4e590"
+      },
+      {
+        "forwarder": null,
+        "name": "?UpdateRegistry@CVSOutAPOMFXHost@@SAJH@Z",
+        "ordinal": 159,
+        "rva": "0x20370"
+      },
+      {
+        "forwarder": null,
+        "name": "?UpdateRegistry@CVSOutAPOMFXOffload@@SAJH@Z",
+        "ordinal": 160,
+        "rva": "0x1e6c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?UpdateRegistry@CVSOutAPOSFXHost@@SAJH@Z",
+        "ordinal": 161,
+        "rva": "0x1f230"
+      },
+      {
+        "forwarder": null,
+        "name": "?UpdateRegistry@CVSOutAPOSFXOffload@@SAJH@Z",
+        "ordinal": 162,
+        "rva": "0x1f350"
+      },
+      {
+        "forwarder": null,
+        "name": "?WaitForProcessingToComplete@CVSOutAPOMFXBase@@AEAAXXZ",
+        "ordinal": 163,
+        "rva": "0x4eba0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_AtlInitialConstruct@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAJXZ",
+        "ordinal": 164,
+        "rva": "0x293d0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_Cache@CVSOutAPOMFXHost@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z",
+        "ordinal": 165,
+        "rva": "0x29540"
+      },
+      {
+        "forwarder": null,
+        "name": "?_Cache@CVSOutAPOMFXOffload@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z",
+        "ordinal": 166,
+        "rva": "0x295b0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_Cache@CVSOutAPOSFXHost@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z",
+        "ordinal": 167,
+        "rva": "0x29620"
+      },
+      {
+        "forwarder": null,
+        "name": "?_Cache@CVSOutAPOSFXOffload@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z",
+        "ordinal": 168,
+        "rva": "0x29690"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetEntries@CVSOutAPOMFXHost@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ",
+        "ordinal": 169,
+        "rva": "0x29730"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetEntries@CVSOutAPOMFXOffload@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ",
+        "ordinal": 170,
+        "rva": "0x29740"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetEntries@CVSOutAPOSFXHost@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ",
+        "ordinal": 171,
+        "rva": "0x29750"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetEntries@CVSOutAPOSFXOffload@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ",
+        "ordinal": 172,
+        "rva": "0x29760"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetRawUnknown@CVSOutAPOMFXHost@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 173,
+        "rva": "0x29770"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetRawUnknown@CVSOutAPOMFXOffload@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 174,
+        "rva": "0x29780"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetRawUnknown@CVSOutAPOSFXHost@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 175,
+        "rva": "0x29790"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetRawUnknown@CVSOutAPOSFXOffload@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 176,
+        "rva": "0x297a0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_InternalQueryInterface@CVSOutAPOMFXHost@@QEAAJAEBU_GUID@@PEAPEAX@Z",
+        "ordinal": 177,
+        "rva": "0x297b0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_InternalQueryInterface@CVSOutAPOMFXOffload@@QEAAJAEBU_GUID@@PEAPEAX@Z",
+        "ordinal": 178,
+        "rva": "0x298d0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_InternalQueryInterface@CVSOutAPOSFXHost@@QEAAJAEBU_GUID@@PEAPEAX@Z",
+        "ordinal": 179,
+        "rva": "0x299f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_InternalQueryInterface@CVSOutAPOSFXOffload@@QEAAJAEBU_GUID@@PEAPEAX@Z",
+        "ordinal": 180,
+        "rva": "0x29b10"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAX_K@Z",
+        "ordinal": 181,
+        "rva": "0x29c30"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@CVSOutAPOMFXBase@@QEAAX_K@Z",
+        "ordinal": 182,
+        "rva": "0x29c40"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@CVSOutAPOMFXHost@@QEAAX_K@Z",
+        "ordinal": 183,
+        "rva": "0x29c50"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@CVSOutAPOMFXOffload@@QEAAX_K@Z",
+        "ordinal": 184,
+        "rva": "0x29c60"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@CVSOutAPOSFXBase@@QEAAX_K@Z",
+        "ordinal": 185,
+        "rva": "0x29c70"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@CVSOutAPOSFXHost@@QEAAX_K@Z",
+        "ordinal": 186,
+        "rva": "0x29c80"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@CVSOutAPOSFXOffload@@QEAAX_K@Z",
+        "ordinal": 187,
+        "rva": "0x29c90"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@Spatial@thx@@QEAAX_K@Z",
+        "ordinal": 188,
+        "rva": "0x29ca0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_entries@?1??_GetEntries@CVSOutAPOMFXHost@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B",
+        "ordinal": 189,
+        "rva": "0x7a61f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_entries@?1??_GetEntries@CVSOutAPOMFXOffload@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B",
+        "ordinal": 190,
+        "rva": "0x7a62d0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_entries@?1??_GetEntries@CVSOutAPOSFXHost@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B",
+        "ordinal": 191,
+        "rva": "0x7a6020"
+      },
+      {
+        "forwarder": null,
+        "name": "?_entries@?1??_GetEntries@CVSOutAPOSFXOffload@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B",
+        "ordinal": 192,
+        "rva": "0x7a6130"
+      },
+      {
+        "forwarder": null,
+        "name": "?buildDate@Spatial@thx@@SAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+        "ordinal": 193,
+        "rva": "0x2227e0"
+      },
+      {
+        "forwarder": null,
+        "name": "?cnMaxInputChannels@CVSOutAPOMFXBase@@0IB",
+        "ordinal": 194,
+        "rva": "0x7a6000"
+      },
+      {
+        "forwarder": null,
+        "name": "?cnMaxOutputChannels@CVSOutAPOMFXBase@@0IB",
+        "ordinal": 195,
+        "rva": "0x7a6004"
+      },
+      {
+        "forwarder": null,
+        "name": "?findDRCForLevel@thx@@YA?AV?$vector@UDRC@thx@@V?$allocator@UDRC@thx@@@std@@@std@@IAEBV?$vector@V?$map@IUDRC@thx@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUDRC@thx@@@std@@@4@@std@@V?$allocator@V?$map@IUDRC@thx@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUDRC@thx@@@std@@@4@@std@@@2@@3@@Z",
+        "ordinal": 196,
+        "rva": "0x4c2a80"
+      },
+      {
+        "forwarder": null,
+        "name": "?frameSize@Spatial@thx@@QEBA_KXZ",
+        "ordinal": 197,
+        "rva": "0x2270e0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getConfigurationPath@Spatial@thx@@SAQEBDXZ",
+        "ordinal": 198,
+        "rva": "0x2270f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getDeviceOrientation@Spatial@thx@@QEBA?AW4DeviceOrientation@12@XZ",
+        "ordinal": 199,
+        "rva": "0x29d90"
+      },
+      {
+        "forwarder": null,
+        "name": "?getDimensions@Room@thx@@QEBAAEBV?$array@M$02@std@@XZ",
+        "ordinal": 200,
+        "rva": "0x20e440"
+      },
+      {
+        "forwarder": null,
+        "name": "?getFramesPerSecond@CVSOutAPOMFXBase@@QEBAMXZ",
+        "ordinal": 201,
+        "rva": "0x29da0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getInstance@Room@thx@@SAPEBU12@W4type@12@@Z",
+        "ordinal": 202,
+        "rva": "0x20e450"
+      },
+      {
+        "forwarder": null,
+        "name": "?getListeningMode@thx@@YA?AW4ListeningMode@Spatial@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEBV31@@Z",
+        "ordinal": 203,
+        "rva": "0x227610"
+      },
+      {
+        "forwarder": null,
+        "name": "?getName@Room@thx@@QEBAAEBV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ",
+        "ordinal": 204,
+        "rva": "0x20f9f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getReflectivity@Room@thx@@QEBAAEBV?$array@M$05@std@@XZ",
+        "ordinal": 205,
+        "rva": "0x20fe70"
+      },
+      {
+        "forwarder": null,
+        "name": "?kSamplingRate@Ambisonics@thx@@2GB",
+        "ordinal": 206,
+        "rva": "0x52c748"
+      },
+      {
+        "forwarder": null,
+        "name": "?listeningMode@Spatial@thx@@QEBA?AW4ListeningMode@12@XZ",
+        "ordinal": 207,
+        "rva": "0x29db0"
+      },
+      {
+        "forwarder": null,
+        "name": "?nDimensions@Room@thx@@2HB",
+        "ordinal": 208,
+        "rva": "0x5147bc"
+      },
+      {
+        "forwarder": null,
+        "name": "?nReflectivity@Room@thx@@2HB",
+        "ordinal": 209,
+        "rva": "0x5147c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?parse@Room@thx@@SA?AW4type@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "ordinal": 210,
+        "rva": "0x20fe80"
+      },
+      {
+        "forwarder": null,
+        "name": "?process@Spatial@thx@@QEAAXPEBQEBMQEBQEAM@Z",
+        "ordinal": 211,
+        "rva": "0x228210"
+      },
+      {
+        "forwarder": null,
+        "name": "?room@Spatial@thx@@QEBAAEBURoom@2@XZ",
+        "ordinal": 212,
+        "rva": "0x29e30"
+      },
+      {
+        "forwarder": null,
+        "name": "?sConfigurationPath@Spatial@thx@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A",
+        "ordinal": 213,
+        "rva": "0x5e32c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?samplingRate@Spatial@thx@@QEBA_KXZ",
+        "ordinal": 214,
+        "rva": "0x229f10"
+      },
+      {
+        "forwarder": null,
+        "name": "?setConfigurationPath@Spatial@thx@@SAXQEBD@Z",
+        "ordinal": 215,
+        "rva": "0x229f20"
+      },
+      {
+        "forwarder": null,
+        "name": "?setDeviceOrientation@Spatial@thx@@QEAAXW4DeviceOrientation@12@@Z",
+        "ordinal": 216,
+        "rva": "0x22a6b0"
+      },
+      {
+        "forwarder": null,
+        "name": "?setHeadRotation@Spatial@thx@@QEAAXAEBUJPLQuarternion@2@@Z",
+        "ordinal": 217,
+        "rva": "0x22a720"
+      },
+      {
+        "forwarder": null,
+        "name": "?setHeadRotation@Spatial@thx@@QEAAXAEBUTaitBryanAngles@2@@Z",
+        "ordinal": 218,
+        "rva": "0x22a840"
+      },
+      {
+        "forwarder": null,
+        "name": "?shutdown@Spatial@thx@@SAXXZ",
+        "ordinal": 219,
+        "rva": "0x22a890"
+      },
+      {
+        "forwarder": null,
+        "name": "?sm_RegProperties@CVSOutAPOMFXHost@@2V?$CRegAPOProperties@$00@@B",
+        "ordinal": 220,
+        "rva": "0x7a7000"
+      },
+      {
+        "forwarder": null,
+        "name": "?sm_RegProperties@CVSOutAPOMFXOffload@@2V?$CRegAPOProperties@$00@@B",
+        "ordinal": 221,
+        "rva": "0x7a7450"
+      },
+      {
+        "forwarder": null,
+        "name": "?sm_RegProperties@CVSOutAPOSFXHost@@2V?$CRegAPOProperties@$00@@B",
+        "ordinal": 222,
+        "rva": "0x7a7cf0"
+      },
+      {
+        "forwarder": null,
+        "name": "?sm_RegProperties@CVSOutAPOSFXOffload@@2V?$CRegAPOProperties@$00@@B",
+        "ordinal": 223,
+        "rva": "0x7a78a0"
+      },
+      {
+        "forwarder": null,
+        "name": "?upMix@Spatial@thx@@QEBA_NXZ",
+        "ordinal": 224,
+        "rva": "0x29e40"
+      },
+      {
+        "forwarder": null,
+        "name": "?version@Spatial@thx@@SAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
+        "ordinal": 225,
+        "rva": "0x22b880"
+      },
+      {
+        "forwarder": null,
+        "name": "CLSID_VSOutAPOMFXHost",
+        "ordinal": 226,
+        "rva": "0x519160"
+      },
+      {
+        "forwarder": null,
+        "name": "CLSID_VSOutAPOMFXOffload",
+        "ordinal": 227,
+        "rva": "0x519170"
+      },
+      {
+        "forwarder": null,
+        "name": "CLSID_VSOutAPOSFXHost",
+        "ordinal": 228,
+        "rva": "0x519140"
+      },
+      {
+        "forwarder": null,
+        "name": "CLSID_VSOutAPOSFXOffload",
+        "ordinal": 229,
+        "rva": "0x519150"
+      },
+      {
+        "forwarder": null,
+        "name": "DllCanUnloadNow",
+        "ordinal": 230,
+        "rva": "0x29e50"
+      },
+      {
+        "forwarder": null,
+        "name": "DllGetClassObject",
+        "ordinal": 231,
+        "rva": "0x29e80"
+      },
+      {
+        "forwarder": null,
+        "name": "thx_crosstalkv11_get_tuning",
+        "ordinal": 232,
+        "rva": "0x22b900"
+      },
+      {
+        "forwarder": null,
+        "name": "thx_crosstalkv11_set_tuning",
+        "ordinal": 233,
+        "rva": "0x22b910"
+      },
+      {
+        "forwarder": null,
+        "name": "thx_crosstalkv11_set_tuning_JSON",
+        "ordinal": 234,
+        "rva": "0x22be20"
+      },
+      {
+        "forwarder": null,
+        "name": "thx_crosstalkv9_get_tuning",
+        "ordinal": 235,
+        "rva": "0x22c8b0"
+      },
+      {
+        "forwarder": null,
+        "name": "thx_crosstalkv9_set_tuning",
+        "ordinal": 236,
+        "rva": "0x22c8c0"
+      },
+      {
+        "forwarder": null,
+        "name": "thx_crosstalkv9_set_tuning_JSON",
+        "ordinal": 237,
+        "rva": "0x22cee0"
+      },
+      {
+        "forwarder": null,
+        "name": "thx_spatial_set_internal_defaults",
+        "ordinal": 238,
+        "rva": "0x22d4f0"
+      },
+      {
+        "forwarder": null,
+        "name": "thx_width_expansion_set_tuning",
+        "ordinal": 239,
+        "rva": "0x22d990"
+      }
+    ],
+    "imports": {
+      "ADVAPI32.dll": [
+        "EventUnregister",
+        "EventSetInformation",
+        "EventRegister",
+        "RegSetValueExW",
+        "RegQueryInfoKeyW",
+        "RegOpenKeyExW",
+        "RegEnumKeyExW",
+        "RegDeleteValueW",
+        "RegDeleteKeyW",
+        "RegCreateKeyExW",
+        "RegCloseKey",
+        "EventWriteTransfer"
+      ],
+      "KERNEL32.dll": [
+        "SetLastError",
+        "HeapAlloc",
+        "HeapFree",
+        "GetProcessHeap",
+        "EnterCriticalSection",
+        "LeaveCriticalSection",
+        "ReleaseSemaphore",
+        "ReleaseMutex",
+        "WaitForSingleObject",
+        "WaitForSingleObjectEx",
+        "OpenSemaphoreW",
+        "CreateMutexExW",
+        "CreateSemaphoreExW",
+        "GetCurrentProcessId",
+        "GetCurrentThreadId",
+        "FreeLibrary",
+        "GetModuleFileNameA",
+        "GetModuleFileNameW",
+        "GetModuleHandleW",
+        "GetModuleHandleExW",
+        "GetProcAddress",
+        "LoadLibraryExW",
+        "LoadResource",
+        "FreeEnvironmentStringsW",
+        "SizeofResource",
+        "FindResourceW",
+        "FormatMessageW",
+        "lstrcmpiW",
+        "GetEnvironmentStringsW",
+        "MultiByteToWideChar",
+        "WideCharToMultiByte",
+        "EncodePointer",
+        "OutputDebugStringW",
+        "DebugBreak",
+        "RaiseException",
+        "SetEvent",
+        "SwitchToThread",
+        "Sleep",
+        "DeleteCriticalSection",
+        "GetCommandLineW",
+        "GetCommandLineA",
+        "GetOEMCP",
+        "GetACP",
+        "IsValidCodePage",
+        "GetTimeZoneInformation",
+        "HeapQueryInformation",
+        "GetFileSizeEx",
+        "SetEndOfFile",
+        "ResetEvent",
+        "CreateEventW",
+        "SetStdHandle",
+        "FlushFileBuffers",
+        "WaitForMultipleObjects",
+        "GetCurrentProcess",
+        "CreateThread",
+        "GetCurrentThread",
+        "SetThreadPriority",
+        "GetExitCodeThread",
+        "ResumeThread",
+        "GetCurrentProcessorNumber",
+        "SetThreadDescription",
+        "GetProcessAffinityMask",
+        "SetThreadAffinityMask",
+        "EnumSystemLocalesW",
+        "GetUserDefaultLCID",
+        "IsValidLocale",
+        "GetLocaleInfoW",
+        "LCMapStringW",
+        "CompareStringW",
+        "IsDebuggerPresent",
+        "GetTimeFormatW",
+        "GetDateFormatW",
+        "InitializeCriticalSectionAndSpinCount",
+        "InitializeCriticalSection",
+        "GetCurrentDirectoryW",
+        "FindClose",
+        "FindFirstFileW",
+        "FindNextFileW",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "GetTickCount64",
+        "InitializeCriticalSectionEx",
+        "DecodePointer",
+        "GetLastError",
+        "CloseHandle",
+        "LocalFree",
+        "FormatMessageA",
+        "ReleaseSRWLockExclusive",
+        "ReleaseSRWLockShared",
+        "AcquireSRWLockExclusive",
+        "AcquireSRWLockShared",
+        "TryAcquireSRWLockExclusive",
+        "TryAcquireSRWLockShared",
+        "InitializeSRWLock",
+        "TryEnterCriticalSection",
+        "InitOnceBeginInitialize",
+        "InitOnceComplete",
+        "GetStringTypeW",
+        "GetSystemTimePreciseAsFileTime",
+        "LCMapStringEx",
+        "GetLocaleInfoEx",
+        "CompareStringEx",
+        "GetCPInfo",
+        "__C_specific_handler",
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlVirtualUnwind",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "TerminateProcess",
+        "IsProcessorFeaturePresent",
+        "WakeAllConditionVariable",
+        "SleepConditionVariableSRW",
+        "InitializeSListHead",
+        "GetSystemTimeAsFileTime",
+        "GetStartupInfoW",
+        "RtlPcToFileHeader",
+        "RtlUnwindEx",
+        "InterlockedPushEntrySList",
+        "InterlockedFlushSList",
+        "FlsAlloc",
+        "FlsGetValue",
+        "FlsSetValue",
+        "FlsFree",
+        "GetStdHandle",
+        "GetFileType",
+        "WriteConsoleW",
+        "GetSystemInfo",
+        "VirtualAlloc",
+        "VirtualProtect",
+        "VirtualQuery",
+        "SetEnvironmentVariableW",
+        "SetCurrentDirectoryW",
+        "CreateDirectoryW",
+        "GetFileAttributesExW",
+        "CreateFileW",
+        "GetDriveTypeW",
+        "GetFileInformationByHandle",
+        "PeekNamedPipe",
+        "SystemTimeToTzSpecificLocalTime",
+        "FileTimeToSystemTime",
+        "DuplicateHandle",
+        "ReadFile",
+        "GetConsoleMode",
+        "ReadConsoleW",
+        "WriteFile",
+        "GetConsoleOutputCP",
+        "ExitProcess",
+        "FindFirstFileExW",
+        "SetFilePointerEx",
+        "GetFullPathNameW",
+        "SetConsoleCtrlHandler",
+        "HeapSize",
+        "HeapReAlloc",
+        "RtlUnwind"
+      ],
+      "OLEAUT32.dll": [
+        "SetErrorInfo",
+        "VarUI4FromStr",
+        "SysFreeString",
+        "CreateErrorInfo"
+      ],
+      "USER32.dll": [
+        "CharNextW",
+        "LoadStringW"
+      ],
+      "api-ms-win-core-synch-l1-2-0.dll": [
+        "WaitOnAddress",
+        "WakeByAddressSingle"
+      ],
+      "ole32.dll": [
+        "ProgIDFromCLSID",
+        "PropVariantClear",
+        "CoTaskMemFree",
+        "CoTaskMemRealloc",
+        "CoTaskMemAlloc",
+        "CoCreateGuid",
+        "CoCreateInstance",
+        "CoInitializeEx",
+        "StringFromCLSID"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "catalog-326/THXOutAPO-SSE2-v3.dll",
+    "pe_format": "PE32+",
+    "sha256": "b99004edb03da489749f684c108825644cf7f06d9660312df2a3129838f13856",
+    "version": {
+      "CompanyName": "Windows (R) Win 7 DDK provider",
+      "FileVersion": "3.2.6.0",
+      "OriginalFilename": "THXOutAPO-AVX2-v3.Dll",
+      "ProductVersion": "3.2.6.0"
+    }
+  },
+  {
+    "bytes": 1173160,
+    "delay_imports": {},
+    "exported_clsids": {
+      "CLSID_VSMicAPOMFX": "868989ee-5d2f-42ae-a7e4-ea830d24a684"
+    },
+    "exports": [
+      {
+        "forwarder": null,
+        "name": "??0?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAA@XZ",
+        "ordinal": 1,
+        "rva": "0x4200"
+      },
+      {
+        "forwarder": null,
+        "name": "??0CVSMicAPOMFX@@QEAA@XZ",
+        "ordinal": 2,
+        "rva": "0x11110"
+      },
+      {
+        "forwarder": null,
+        "name": "??1?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAA@XZ",
+        "ordinal": 3,
+        "rva": "0x43d0"
+      },
+      {
+        "forwarder": null,
+        "name": "??1CVSMicAPOMFX@@UEAA@XZ",
+        "ordinal": 4,
+        "rva": "0x13540"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@QEAAAEAV01@$$QEAV01@@Z",
+        "ordinal": 5,
+        "rva": "0x4660"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@QEAAAEAV01@AEBV01@@Z",
+        "ordinal": 6,
+        "rva": "0x4670"
+      },
+      {
+        "forwarder": null,
+        "name": "??4?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAAEAV01@AEBV01@@Z",
+        "ordinal": 7,
+        "rva": "0x4680"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSMicAPOMFX@@6BIAudioProcessingObject@@@",
+        "ordinal": 8,
+        "rva": "0x114138"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSMicAPOMFX@@6BIAudioProcessingObjectConfiguration@@@",
+        "ordinal": 9,
+        "rva": "0x1141e0"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSMicAPOMFX@@6BIAudioProcessingObjectRT@@@",
+        "ordinal": 10,
+        "rva": "0x1141a8"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSMicAPOMFX@@6BIAudioSystemEffects3@@@",
+        "ordinal": 11,
+        "rva": "0x114210"
+      },
+      {
+        "forwarder": null,
+        "name": "??_7CVSMicAPOMFX@@6BIVSMicAPOMFX@@@",
+        "ordinal": 12,
+        "rva": "0x114248"
+      },
+      {
+        "forwarder": null,
+        "name": "?APOProcess@CVSMicAPOMFX@@UEAAXIPEAPEAUAPO_CONNECTION_PROPERTY@@I0@Z",
+        "ordinal": 13,
+        "rva": "0xd31d0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@SAJIAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 14,
+        "rva": "0x64f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@SAJIKPEBGAEBU_GUID@@JPEAUHINSTANCE__@@@Z",
+        "ordinal": 15,
+        "rva": "0x6520"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@SAJPEBDAEBU_GUID@@J@Z",
+        "ordinal": 16,
+        "rva": "0x6560"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@SAJPEBDK0AEBU_GUID@@J@Z",
+        "ordinal": 17,
+        "rva": "0x6590"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@SAJPEBGAEBU_GUID@@J@Z",
+        "ordinal": 18,
+        "rva": "0x65c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?Error@?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@SAJPEBGK0AEBU_GUID@@J@Z",
+        "ordinal": 19,
+        "rva": "0x6600"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetControllableSystemEffectsList@CVSMicAPOMFX@@UEAAJPEAPEAUAUDIO_SYSTEMEFFECT@@PEAIPEAX@Z",
+        "ordinal": 20,
+        "rva": "0xcc70"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetEffectsList@CVSMicAPOMFX@@UEAAJPEAPEAU_GUID@@PEAIPEAX@Z",
+        "ordinal": 21,
+        "rva": "0xcb00"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetLatency@CVSMicAPOMFX@@UEAAJPEA_J@Z",
+        "ordinal": 22,
+        "rva": "0xbca0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectCLSID@?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@SAAEBU_GUID@@XZ",
+        "ordinal": 23,
+        "rva": "0x6ea0"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetObjectDescription@?$CComCoClass@VCVSMicAPOMFX@@$1?CLSID_VSMicAPOMFX@@3U_GUID@@B@ATL@@SAPEBGXZ",
+        "ordinal": 24,
+        "rva": "0x2960"
+      },
+      {
+        "forwarder": null,
+        "name": "?GetUnknown@CVSMicAPOMFX@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 25,
+        "rva": "0x7170"
+      },
+      {
+        "forwarder": null,
+        "name": "?Initialize@CVSMicAPOMFX@@UEAAJIPEAE@Z",
+        "ordinal": 26,
+        "rva": "0xc1a0"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalAddRef@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAKXZ",
+        "ordinal": 27,
+        "rva": "0x7650"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructAddRef@CVSMicAPOMFX@@QEAAXXZ",
+        "ordinal": 28,
+        "rva": "0x7660"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalFinalConstructRelease@CVSMicAPOMFX@@QEAAXXZ",
+        "ordinal": 29,
+        "rva": "0x7670"
+      },
+      {
+        "forwarder": null,
+        "name": "?InternalRelease@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAKXZ",
+        "ordinal": 30,
+        "rva": "0x7680"
+      },
+      {
+        "forwarder": null,
+        "name": "?IsInputFormatSupported@CVSMicAPOMFX@@UEAAJPEAUIAudioMediaType@@0PEAPEAU2@@Z",
+        "ordinal": 31,
+        "rva": "0xc780"
+      },
+      {
+        "forwarder": null,
+        "name": "?IsOutputFormatSupported@CVSMicAPOMFX@@UEAAJPEAUIAudioMediaType@@0PEAPEAU2@@Z",
+        "ordinal": 32,
+        "rva": "0xc940"
+      },
+      {
+        "forwarder": null,
+        "name": "?Lock@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAXXZ",
+        "ordinal": 33,
+        "rva": "0x7690"
+      },
+      {
+        "forwarder": null,
+        "name": "?LockForProcess@CVSMicAPOMFX@@UEAAJIPEAPEAUAPO_CONNECTION_DESCRIPTOR@@I0@Z",
+        "ordinal": 34,
+        "rva": "0xbe20"
+      },
+      {
+        "forwarder": null,
+        "name": "?SetAudioSystemEffectState@CVSMicAPOMFX@@UEAAJU_GUID@@W4AUDIO_SYSTEMEFFECT_STATE@@@Z",
+        "ordinal": 35,
+        "rva": "0xcc80"
+      },
+      {
+        "forwarder": null,
+        "name": "?ThreadProc@CVSMicAPOMFX@@AEAAXXZ",
+        "ordinal": 36,
+        "rva": "0x15d60"
+      },
+      {
+        "forwarder": null,
+        "name": "?Unlock@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAXXZ",
+        "ordinal": 37,
+        "rva": "0xac10"
+      },
+      {
+        "forwarder": null,
+        "name": "?UnlockForProcess@CVSMicAPOMFX@@UEAAJXZ",
+        "ordinal": 38,
+        "rva": "0xc020"
+      },
+      {
+        "forwarder": null,
+        "name": "?UpdateRegistry@CVSMicAPOMFX@@SAJH@Z",
+        "ordinal": 39,
+        "rva": "0x2970"
+      },
+      {
+        "forwarder": null,
+        "name": "?VADOutClientInit@CVSMicAPOMFX@@AEAAXXZ",
+        "ordinal": 40,
+        "rva": "0x19820"
+      },
+      {
+        "forwarder": null,
+        "name": "?VADOutClientSendMonoAudio@CVSMicAPOMFX@@AEAAXPEAMI@Z",
+        "ordinal": 41,
+        "rva": "0x1c260"
+      },
+      {
+        "forwarder": null,
+        "name": "?VADOutClientTerm@CVSMicAPOMFX@@AEAAX_N@Z",
+        "ordinal": 42,
+        "rva": "0x1ca80"
+      },
+      {
+        "forwarder": null,
+        "name": "?ValidateAndCacheConnectionInfo@CVSMicAPOMFX@@UEAAJIPEAPEAUAPO_CONNECTION_DESCRIPTOR@@I0@Z",
+        "ordinal": 43,
+        "rva": "0xcc90"
+      },
+      {
+        "forwarder": null,
+        "name": "?_AtlInitialConstruct@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAJXZ",
+        "ordinal": 44,
+        "rva": "0xb3b0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_Cache@CVSMicAPOMFX@@SAJPEAXAEBU_GUID@@PEAPEAX_K@Z",
+        "ordinal": 45,
+        "rva": "0xb530"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetEntries@CVSMicAPOMFX@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ",
+        "ordinal": 46,
+        "rva": "0xb5d0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_GetRawUnknown@CVSMicAPOMFX@@QEAAPEAUIUnknown@@XZ",
+        "ordinal": 47,
+        "rva": "0xb5e0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_InternalQueryInterface@CVSMicAPOMFX@@QEAAJAEBU_GUID@@PEAPEAX@Z",
+        "ordinal": 48,
+        "rva": "0xb5f0"
+      },
+      {
+        "forwarder": null,
+        "name": "?_ThreadProc@CVSMicAPOMFX@@CAKPEAX@Z",
+        "ordinal": 49,
+        "rva": "0xb730"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@?$CComObjectRootEx@VCComMultiThreadModel@ATL@@@ATL@@QEAAX_K@Z",
+        "ordinal": 50,
+        "rva": "0xb740"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@CVSMicAPOMFX@@QEAAX_K@Z",
+        "ordinal": 51,
+        "rva": "0xb750"
+      },
+      {
+        "forwarder": null,
+        "name": "?_entries@?1??_GetEntries@CVSMicAPOMFX@@SAPEBU_ATL_INTMAP_ENTRY@ATL@@XZ@4QBU34@B",
+        "ordinal": 52,
+        "rva": "0x114000"
+      },
+      {
+        "forwarder": null,
+        "name": "?sm_RegProperties@CVSMicAPOMFX@@2V?$CRegAPOProperties@$00@@B",
+        "ordinal": 53,
+        "rva": "0x115000"
+      },
+      {
+        "forwarder": null,
+        "name": "CLSID_VSMicAPOMFX",
+        "ordinal": 54,
+        "rva": "0xd8500"
+      },
+      {
+        "forwarder": null,
+        "name": "DllCanUnloadNow",
+        "ordinal": 55,
+        "rva": "0xbc30"
+      },
+      {
+        "forwarder": null,
+        "name": "DllGetClassObject",
+        "ordinal": 56,
+        "rva": "0xbc60"
+      }
+    ],
+    "imports": {
+      "ADVAPI32.dll": [
+        "EventSetInformation",
+        "EventUnregister",
+        "EventRegister",
+        "RegSetValueExW",
+        "RegQueryInfoKeyW",
+        "RegOpenKeyExW",
+        "RegEnumKeyExW",
+        "RegDeleteValueW",
+        "RegDeleteKeyW",
+        "RegCreateKeyExW",
+        "RegCloseKey",
+        "EventWriteTransfer"
+      ],
+      "KERNEL32.dll": [
+        "InitializeCriticalSectionEx",
+        "DeleteCriticalSection",
+        "ReleaseSemaphore",
+        "ReleaseMutex",
+        "WaitForSingleObject",
+        "WaitForSingleObjectEx",
+        "OpenSemaphoreW",
+        "CreateMutexExW",
+        "CreateSemaphoreExW",
+        "GetCurrentProcessId",
+        "GetCurrentThreadId",
+        "FreeLibrary",
+        "GetModuleFileNameA",
+        "GetModuleFileNameW",
+        "GetModuleHandleW",
+        "GetModuleHandleExW",
+        "GetProcAddress",
+        "LoadLibraryExW",
+        "LoadResource",
+        "CreateFileW",
+        "SizeofResource",
+        "FindResourceW",
+        "FormatMessageW",
+        "lstrcmpiW",
+        "ReadConsoleW",
+        "MultiByteToWideChar",
+        "WideCharToMultiByte",
+        "GetProcessHeap",
+        "LeaveCriticalSection",
+        "HeapAlloc",
+        "SetLastError",
+        "GetLastError",
+        "RaiseException",
+        "CloseHandle",
+        "DecodePointer",
+        "ReadFile",
+        "GetConsoleMode",
+        "GetConsoleOutputCP",
+        "FlushFileBuffers",
+        "SetStdHandle",
+        "SetEnvironmentVariableW",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "__C_specific_handler",
+        "EncodePointer",
+        "GetCommandLineW",
+        "SetEvent",
+        "ResetEvent",
+        "CreateEventW",
+        "OpenEventW",
+        "Sleep",
+        "WaitForMultipleObjects",
+        "CreateThread",
+        "PulseEvent",
+        "GetCommandLineA",
+        "GetOEMCP",
+        "GetACP",
+        "IsValidCodePage",
+        "HeapFree",
+        "FindNextFileW",
+        "FindFirstFileExW",
+        "InitializeCriticalSection",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "GetTickCount64",
+        "OutputDebugStringW",
+        "DebugBreak",
+        "IsDebuggerPresent",
+        "EnterCriticalSection",
+        "FormatMessageA",
+        "InitializeSRWLock",
+        "ReleaseSRWLockExclusive",
+        "AcquireSRWLockExclusive",
+        "TryAcquireSRWLockExclusive",
+        "TryEnterCriticalSection",
+        "LocalFree",
+        "LCMapStringEx",
+        "GetSystemTimePreciseAsFileTime",
+        "GetLocaleInfoEx",
+        "GetStringTypeW",
+        "CompareStringEx",
+        "GetCPInfo",
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlVirtualUnwind",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "GetCurrentProcess",
+        "TerminateProcess",
+        "IsProcessorFeaturePresent",
+        "WakeAllConditionVariable",
+        "SleepConditionVariableSRW",
+        "GetSystemTimeAsFileTime",
+        "InitializeSListHead",
+        "GetStartupInfoW",
+        "RtlPcToFileHeader",
+        "RtlUnwindEx",
+        "InterlockedPushEntrySList",
+        "InterlockedFlushSList",
+        "FlsAlloc",
+        "FlsGetValue",
+        "FlsSetValue",
+        "FlsFree",
+        "GetSystemInfo",
+        "VirtualAlloc",
+        "VirtualProtect",
+        "VirtualQuery",
+        "GetStdHandle",
+        "GetFileType",
+        "WriteConsoleW",
+        "ExitProcess",
+        "GetCurrentThread",
+        "HeapSize",
+        "HeapReAlloc",
+        "InitializeCriticalSectionAndSpinCount",
+        "GetDateFormatW",
+        "GetTimeFormatW",
+        "CompareStringW",
+        "LCMapStringW",
+        "GetLocaleInfoW",
+        "IsValidLocale",
+        "GetUserDefaultLCID",
+        "EnumSystemLocalesW",
+        "WriteFile",
+        "SetConsoleCtrlHandler",
+        "GetFileSizeEx",
+        "SetFilePointerEx",
+        "GetTimeZoneInformation",
+        "FindClose",
+        "RtlUnwind"
+      ],
+      "OLEAUT32.dll": [
+        "VarUI4FromStr",
+        "SysFreeString",
+        "SetErrorInfo",
+        "CreateErrorInfo"
+      ],
+      "USER32.dll": [
+        "CharNextW",
+        "LoadStringW"
+      ],
+      "ole32.dll": [
+        "CoInitializeEx",
+        "CoTaskMemRealloc",
+        "CoTaskMemAlloc",
+        "ProgIDFromCLSID",
+        "CoTaskMemFree",
+        "PropVariantClear",
+        "CoCreateInstance"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "catalog-326/THXMicAPO-SSE2-v3.dll",
+    "pe_format": "PE32+",
+    "sha256": "96b3dc308b1e9f36923e6c00e8b07efdfe866096a716a4696a0dc433f5caed27",
+    "version": {
+      "CompanyName": "Windows (R) Win 7 DDK provider",
+      "FileVersion": "3.2.6.0",
+      "OriginalFilename": "THXMicAPO-AVX2-v3.dll",
+      "ProductVersion": "3.2.6.0"
+    }
+  },
+  {
+    "bytes": 3408720,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [
+      {
+        "forwarder": null,
+        "name": "??0Room@thx@@AEAA@W4type@01@AEAY02$$CBMAEAY05$$CBM@Z",
+        "ordinal": 1,
+        "rva": "0x3610"
+      },
+      {
+        "forwarder": null,
+        "name": "??0Room@thx@@QEAA@AEBU01@@Z",
+        "ordinal": 2,
+        "rva": "0x3ef0"
+      },
+      {
+        "forwarder": null,
+        "name": "??0Room@thx@@QEAA@AEBV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@AEBV?$array@M$02@3@AEBV?$array@M$05@3@@Z",
+        "ordinal": 3,
+        "rva": "0x44c0"
+      },
+      {
+        "forwarder": null,
+        "name": "??1Room@thx@@QEAA@XZ",
+        "ordinal": 4,
+        "rva": "0x5ab0"
+      },
+      {
+        "forwarder": null,
+        "name": "??4Room@thx@@QEAAAEAU01@AEBU01@@Z",
+        "ordinal": 5,
+        "rva": "0x6570"
+      },
+      {
+        "forwarder": null,
+        "name": "??6thx@@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@AEAV12@AEBURoom@0@@Z",
+        "ordinal": 6,
+        "rva": "0x7820"
+      },
+      {
+        "forwarder": null,
+        "name": "??6thx@@YAAEAV?$basic_ostream@DU?$char_traits@D@std@@@std@@AEAV12@W4type@Room@0@@Z",
+        "ordinal": 7,
+        "rva": "0x79c0"
+      },
+      {
+        "forwarder": null,
+        "name": "??8thx@@YA_NAEBURoom@0@0@Z",
+        "ordinal": 8,
+        "rva": "0x7c00"
+      },
+      {
+        "forwarder": null,
+        "name": "??9thx@@YA_NAEBURoom@0@0@Z",
+        "ordinal": 9,
+        "rva": "0x7d10"
+      },
+      {
+        "forwarder": null,
+        "name": "??MRoom@thx@@QEBA_NAEBU01@@Z",
+        "ordinal": 10,
+        "rva": "0x7e20"
+      },
+      {
+        "forwarder": null,
+        "name": "?getDimensions@Room@thx@@QEBAAEBV?$array@M$02@std@@XZ",
+        "ordinal": 11,
+        "rva": "0xbee0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getInstance@Room@thx@@SAPEBU12@W4type@12@@Z",
+        "ordinal": 12,
+        "rva": "0xbef0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getName@Room@thx@@QEBAAEBV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ",
+        "ordinal": 13,
+        "rva": "0xd760"
+      },
+      {
+        "forwarder": null,
+        "name": "?getReflectivity@Room@thx@@QEBAAEBV?$array@M$05@std@@XZ",
+        "ordinal": 14,
+        "rva": "0xdbe0"
+      },
+      {
+        "forwarder": null,
+        "name": "?nDimensions@Room@thx@@2HB",
+        "ordinal": 15,
+        "rva": "0x28fea4"
+      },
+      {
+        "forwarder": null,
+        "name": "?nReflectivity@Room@thx@@2HB",
+        "ordinal": 16,
+        "rva": "0x28fea8"
+      },
+      {
+        "forwarder": null,
+        "name": "?parse@Room@thx@@SA?AW4type@12@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "ordinal": 17,
+        "rva": "0xdfd0"
+      }
+    ],
+    "imports": {
+      "ADVAPI32.dll": [
+        "CreateProcessAsUserW",
+        "EventUnregister",
+        "EventSetInformation",
+        "EventWriteTransfer",
+        "SetEntriesInAclW",
+        "SetSecurityDescriptorDacl",
+        "RevertToSelf",
+        "InitializeSecurityDescriptor",
+        "ImpersonateLoggedOnUser",
+        "FreeSid",
+        "DuplicateToken",
+        "AllocateAndInitializeSid",
+        "StartServiceCtrlDispatcherW",
+        "SetServiceStatus",
+        "RegisterServiceCtrlHandlerExW",
+        "OpenServiceW",
+        "OpenSCManagerW",
+        "DeleteService",
+        "CreateServiceW",
+        "ControlService",
+        "CloseServiceHandle",
+        "ChangeServiceConfigW",
+        "RegGetValueW",
+        "RegSetKeyValueW",
+        "RegSetValueExW",
+        "RegRenameKey",
+        "RegQueryValueExW",
+        "RegQueryInfoKeyW",
+        "RegOpenKeyExW",
+        "RegEnumValueW",
+        "RegEnumKeyExW",
+        "RegDeleteValueW",
+        "RegDeleteKeyW",
+        "RegCreateKeyExW",
+        "RegCloseKey",
+        "ReportEventW",
+        "RegisterEventSourceW",
+        "DeregisterEventSource",
+        "EventRegister"
+      ],
+      "IPHLPAPI.DLL": [
+        "GetAdaptersAddresses",
+        "if_nametoindex",
+        "if_indextoname"
+      ],
+      "KERNEL32.dll": [
+        "DeleteFileW",
+        "GetTempPathW",
+        "RtlUnwind",
+        "SetFileCompletionNotificationModes",
+        "AcquireSRWLockShared",
+        "ReleaseSRWLockShared",
+        "GetQueuedCompletionStatusEx",
+        "CreateIoCompletionPort",
+        "GetHandleInformation",
+        "LoadLibraryA",
+        "OutputDebugStringW",
+        "PulseEvent",
+        "LocalFree",
+        "LocalAlloc",
+        "GetTickCount64",
+        "SetThreadDescription",
+        "GetCurrentThread",
+        "OpenEventW",
+        "CreateFileW",
+        "MultiByteToWideChar",
+        "WTSGetActiveConsoleSessionId",
+        "lstrcmpiW",
+        "FindResourceW",
+        "SizeofResource",
+        "LoadResource",
+        "LoadLibraryExW",
+        "GetModuleHandleW",
+        "GetModuleFileNameW",
+        "FreeLibrary",
+        "GetSystemDirectoryW",
+        "GetCurrentThreadId",
+        "CreateThread",
+        "Sleep",
+        "CreateEventW",
+        "WaitForSingleObject",
+        "SetEvent",
+        "LeaveCriticalSection",
+        "EnterCriticalSection",
+        "CloseHandle",
+        "GetCommandLineW",
+        "ProcessIdToSessionId",
+        "DeleteCriticalSection",
+        "FormatMessageW",
+        "GetTickCount",
+        "GetThreadPriority",
+        "SetThreadPriority",
+        "InitializeCriticalSection",
+        "SetHandleInformation",
+        "GetFileAttributesA",
+        "DeleteFileA",
+        "RemoveDirectoryW",
+        "ReadFile",
+        "GetProcAddress",
+        "InitializeCriticalSectionEx",
+        "GetLastError",
+        "RaiseException",
+        "GetFileSize",
+        "WriteConsoleW",
+        "GetProcessHeap",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "GetCommandLineA",
+        "GetOEMCP",
+        "GetACP",
+        "IsValidCodePage",
+        "FindFirstFileExW",
+        "GetTimeZoneInformation",
+        "GetFileSizeEx",
+        "SetFilePointerEx",
+        "SetEndOfFile",
+        "FlushFileBuffers",
+        "SetConsoleCtrlHandler",
+        "SetStdHandle",
+        "EnumSystemLocalesW",
+        "GetUserDefaultLCID",
+        "IsValidLocale",
+        "GetLocaleInfoW",
+        "LCMapStringW",
+        "CompareStringW",
+        "GetTimeFormatW",
+        "GetDateFormatW",
+        "GetFullPathNameW",
+        "HeapReAlloc",
+        "HeapSize",
+        "HeapAlloc",
+        "HeapFree",
+        "GetStdHandle",
+        "ExitProcess",
+        "GetConsoleOutputCP",
+        "WriteFile",
+        "ReadConsoleW",
+        "GetConsoleMode",
+        "GetFileAttributesExW",
+        "CreateDirectoryW",
+        "GetCurrentDirectoryW",
+        "FindClose",
+        "FindNextFileW",
+        "SetLastError",
+        "WideCharToMultiByte",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "GetCurrentProcessId",
+        "FindFirstFileA",
+        "FindNextFileA",
+        "FormatMessageA",
+        "InitializeConditionVariable",
+        "WakeConditionVariable",
+        "WakeAllConditionVariable",
+        "SleepConditionVariableCS",
+        "SleepConditionVariableSRW",
+        "InitializeSRWLock",
+        "ReleaseSRWLockExclusive",
+        "AcquireSRWLockExclusive",
+        "TryEnterCriticalSection",
+        "WaitForSingleObjectEx",
+        "GetExitCodeThread",
+        "GetStringTypeW",
+        "InitOnceBeginInitialize",
+        "InitOnceComplete",
+        "EncodePointer",
+        "LCMapStringEx",
+        "FlsAlloc",
+        "FlsGetValue",
+        "FlsSetValue",
+        "FlsFree",
+        "InitOnceExecuteOnce",
+        "GetSystemTimeAsFileTime",
+        "GetLocaleInfoEx",
+        "CompareStringEx",
+        "GetCPInfo",
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlVirtualUnwind",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "GetCurrentProcess",
+        "TerminateProcess",
+        "IsProcessorFeaturePresent",
+        "InitializeCriticalSectionAndSpinCount",
+        "ResetEvent",
+        "IsDebuggerPresent",
+        "GetStartupInfoW",
+        "InitializeSListHead",
+        "RtlPcToFileHeader",
+        "RtlUnwindEx",
+        "TlsAlloc",
+        "TlsGetValue",
+        "TlsSetValue",
+        "TlsFree",
+        "GetDriveTypeW",
+        "GetFileInformationByHandle",
+        "GetFileType",
+        "PeekNamedPipe",
+        "SystemTimeToTzSpecificLocalTime",
+        "FileTimeToSystemTime",
+        "ExitThread",
+        "ResumeThread",
+        "FreeLibraryAndExitThread",
+        "GetModuleHandleExW",
+        "SetEnvironmentVariableW",
+        "DecodePointer"
+      ],
+      "OLEAUT32.dll": [
+        "VarUI4FromStr",
+        "UnRegisterTypeLib",
+        "RegisterTypeLib",
+        "SysFreeString",
+        "SysAllocString",
+        "SysStringLen",
+        "LoadTypeLib"
+      ],
+      "RPCRT4.dll": [
+        "UuidToStringA",
+        "CStdStubBuffer_DebugServerRelease",
+        "CStdStubBuffer_DebugServerQueryInterface",
+        "CStdStubBuffer_CountRefs",
+        "CStdStubBuffer_IsIIDSupported",
+        "RpcStringFreeA",
+        "CStdStubBuffer_Disconnect",
+        "CStdStubBuffer_Connect",
+        "CStdStubBuffer_AddRef",
+        "CStdStubBuffer_QueryInterface",
+        "NdrOleFree",
+        "NdrOleAllocate",
+        "IUnknown_Release_Proxy",
+        "IUnknown_AddRef_Proxy",
+        "IUnknown_QueryInterface_Proxy",
+        "NdrCStdStubBuffer_Release",
+        "UuidCreate",
+        "CStdStubBuffer_Invoke"
+      ],
+      "SHELL32.dll": [
+        "SHGetKnownFolderPath"
+      ],
+      "USER32.dll": [
+        "MessageBoxW",
+        "CharNextW",
+        "PostThreadMessageW",
+        "DispatchMessageW",
+        "LoadStringW",
+        "wsprintfW",
+        "GetMessageW",
+        "TranslateMessage",
+        "CharUpperW"
+      ],
+      "USERENV.dll": [
+        "LoadUserProfileW",
+        "UnloadUserProfile"
+      ],
+      "WS2_32.dll": [
+        "setsockopt",
+        "gethostname",
+        "WSAGetLastError",
+        "getnameinfo",
+        "sendto",
+        "ntohl",
+        "WSAPoll",
+        "accept",
+        "connect",
+        "ioctlsocket",
+        "getsockname",
+        "htons",
+        "listen",
+        "recv",
+        "send",
+        "WSAStartup",
+        "WSACleanup",
+        "WSASocketA",
+        "getpeername",
+        "ntohs",
+        "WSAIoctl",
+        "getaddrinfo",
+        "freeaddrinfo",
+        "inet_addr",
+        "inet_ntoa",
+        "recvfrom",
+        "closesocket",
+        "bind",
+        "getsockopt",
+        "socket",
+        "htonl",
+        "gethostbyname"
+      ],
+      "WTSAPI32.dll": [
+        "WTSQueryUserToken",
+        "WTSFreeMemory",
+        "WTSQuerySessionInformationW"
+      ],
+      "ole32.dll": [
+        "CoReleaseServerProcess",
+        "CoInitializeSecurity",
+        "CoCreateInstance",
+        "CoResumeClassObjects",
+        "CoUninitialize",
+        "StringFromGUID2",
+        "CoTaskMemAlloc",
+        "CoTaskMemRealloc",
+        "CoTaskMemFree",
+        "CoAddRefServerProcess",
+        "CoInitializeEx",
+        "CoRegisterClassObject",
+        "CoRevokeClassObject"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "catalog-326-service/VSSrv.exe",
+    "pe_format": "PE32+",
+    "sha256": "3188abdc8f3f1dea849f5c46ed43cf63a446ae594eaa44a002dd9b91d1fe3de0",
+    "version": {
+      "CompanyName": "THX Ltd.",
+      "FileVersion": "3.2.6.0",
+      "OriginalFilename": "VSSrv.exe",
+      "ProductVersion": "3.2.6.0"
+    }
+  },
+  {
+    "bytes": 743784,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [],
+    "imports": {
+      "ADVAPI32.dll": [
+        "EventRegister",
+        "EventSetInformation",
+        "EventWriteTransfer",
+        "EventUnregister",
+        "RegGetValueW",
+        "RegGetValueA",
+        "GetUserNameW"
+      ],
+      "KERNEL32.dll": [
+        "GetCurrentThreadId",
+        "Sleep",
+        "GetLocalTime",
+        "lstrcatA",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "GetCurrentProcessId",
+        "GetTickCount64",
+        "DecodePointer",
+        "RaiseException",
+        "GetLastError",
+        "EnterCriticalSection",
+        "LeaveCriticalSection",
+        "InitializeCriticalSectionEx",
+        "DeleteCriticalSection",
+        "SetEvent",
+        "CreateMutexW",
+        "CreateEventW",
+        "WaitForMultipleObjects",
+        "CreateThread",
+        "GetTickCount",
+        "WTSGetActiveConsoleSessionId",
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlVirtualUnwind",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "GetCurrentProcess",
+        "TerminateProcess",
+        "IsProcessorFeaturePresent",
+        "GetSystemTimeAsFileTime",
+        "InitializeSListHead",
+        "IsDebuggerPresent",
+        "GetStartupInfoW",
+        "GetModuleHandleW",
+        "InitializeSRWLock",
+        "ReleaseSRWLockExclusive",
+        "AcquireSRWLockExclusive",
+        "TryEnterCriticalSection",
+        "WideCharToMultiByte",
+        "MultiByteToWideChar",
+        "FlsAlloc",
+        "FlsGetValue",
+        "FlsSetValue",
+        "FlsFree",
+        "OpenEventW",
+        "GetProcAddress",
+        "EncodePointer",
+        "LCMapStringEx",
+        "GetLocaleInfoEx",
+        "GetStringTypeW",
+        "CompareStringEx",
+        "GetCPInfo",
+        "OutputDebugStringW",
+        "RtlUnwindEx",
+        "RtlPcToFileHeader",
+        "SetLastError",
+        "InitializeCriticalSectionAndSpinCount",
+        "TlsAlloc",
+        "TlsGetValue",
+        "TlsSetValue",
+        "TlsFree",
+        "FreeLibrary",
+        "LoadLibraryExW",
+        "GetStdHandle",
+        "WriteFile",
+        "GetModuleFileNameW",
+        "ExitProcess",
+        "GetModuleHandleExW",
+        "FlushFileBuffers",
+        "GetConsoleOutputCP",
+        "GetConsoleMode",
+        "HeapFree",
+        "HeapAlloc",
+        "GetFileType",
+        "FindClose",
+        "FindFirstFileExW",
+        "FindNextFileW",
+        "IsValidCodePage",
+        "GetACP",
+        "GetOEMCP",
+        "GetCommandLineA",
+        "GetCommandLineW",
+        "GetEnvironmentStringsW",
+        "FreeEnvironmentStringsW",
+        "SetEnvironmentVariableW",
+        "SetStdHandle",
+        "GetLocaleInfoW",
+        "IsValidLocale",
+        "GetUserDefaultLCID",
+        "EnumSystemLocalesW",
+        "GetDateFormatW",
+        "GetTimeFormatW",
+        "CompareStringW",
+        "LCMapStringW",
+        "GetProcessHeap",
+        "GetFileSizeEx",
+        "SetFilePointerEx",
+        "HeapReAlloc",
+        "GetTimeZoneInformation",
+        "HeapSize",
+        "ReadFile",
+        "ReadConsoleW",
+        "CreateFileW",
+        "WriteConsoleW",
+        "SetEndOfFile",
+        "WaitForSingleObject",
+        "CloseHandle",
+        "OutputDebugStringA"
+      ],
+      "SETUPAPI.dll": [
+        "SetupDiGetClassDevsW",
+        "SetupDiDestroyDeviceInfoList",
+        "SetupDiEnumDeviceInfo",
+        "SetupDiGetDevicePropertyW"
+      ],
+      "USER32.dll": [
+        "wsprintfW"
+      ],
+      "WTSAPI32.dll": [
+        "WTSQuerySessionInformationW",
+        "WTSFreeMemory"
+      ],
+      "ole32.dll": [
+        "CoTaskMemFree",
+        "PropVariantClear",
+        "CLSIDFromString",
+        "StringFromCLSID",
+        "CoCreateInstance",
+        "CoInitializeEx"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "catalog-326-service/VSHelper.exe",
+    "pe_format": "PE32+",
+    "sha256": "625f2e0322441711d562c38b27b95225a7c52dd236804f599ca612e722168fea",
+    "version": {
+      "CompanyName": "VisiSonics",
+      "FileVersion": "3.2.6.0",
+      "OriginalFilename": "VSHelper.exe",
+      "ProductVersion": "3.2.6.0"
+    }
+  },
+  {
+    "bytes": 43376,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [],
+    "imports": {},
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "catalog-326-service/VSSrvInit.exe",
+    "pe_format": "PE32+",
+    "sha256": "e37f1ef12b5aaaa7481cc35058c59de5971b867f323e3af439d72249a11a65ce",
+    "version": {
+      "CompanyName": null,
+      "FileVersion": "1.0.0.0",
+      "OriginalFilename": "VSSrvInit.exe",
+      "ProductVersion": "1.0.0.0"
+    }
+  },
+  {
+    "bytes": 11704552,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [],
+    "imports": {
+      "kernel32.dll": [
+        "WriteFile",
+        "WriteConsoleW",
+        "WerSetFlags",
+        "WerGetFlags",
+        "WaitForMultipleObjects",
+        "WaitForSingleObject",
+        "VirtualQuery",
+        "VirtualFree",
+        "VirtualAlloc",
+        "TlsAlloc",
+        "SwitchToThread",
+        "SuspendThread",
+        "SetWaitableTimer",
+        "SetProcessPriorityBoost",
+        "SetEvent",
+        "SetErrorMode",
+        "SetConsoleCtrlHandler",
+        "RtlVirtualUnwind",
+        "RtlLookupFunctionEntry",
+        "ResumeThread",
+        "RaiseFailFastException",
+        "PostQueuedCompletionStatus",
+        "LoadLibraryW",
+        "LoadLibraryExW",
+        "SetThreadContext",
+        "GetThreadContext",
+        "GetSystemInfo",
+        "GetSystemDirectoryA",
+        "GetStdHandle",
+        "GetQueuedCompletionStatusEx",
+        "GetProcessAffinityMask",
+        "GetProcAddress",
+        "GetErrorMode",
+        "GetEnvironmentStringsW",
+        "GetCurrentThreadId",
+        "GetConsoleMode",
+        "FreeEnvironmentStringsW",
+        "ExitProcess",
+        "DuplicateHandle",
+        "CreateWaitableTimerExW",
+        "CreateThread",
+        "CreateIoCompletionPort",
+        "CreateEventA",
+        "CloseHandle",
+        "AddVectoredExceptionHandler",
+        "AddVectoredContinueHandler"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "catalog-326-config/spatial-config-util.exe",
+    "pe_format": "PE32+",
+    "sha256": "68857a582cd3f9438f0f32f505c2df83dbea7f88eb5a7ff39c204d66f884809b",
+    "version": {
+      "CompanyName": "THX Ltd.",
+      "FileVersion": "4.23.0.0",
+      "OriginalFilename": "spatial-config-util.exe",
+      "ProductVersion": "4.23.0.0"
+    }
+  },
+  {
+    "bytes": 7599096,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [
+      {
+        "forwarder": null,
+        "name": "DllCanUnloadNow",
+        "ordinal": 1,
+        "rva": "0x17dd00"
+      },
+      {
+        "forwarder": null,
+        "name": "DllGetClassObject",
+        "ordinal": 2,
+        "rva": "0x17dd30"
+      },
+      {
+        "forwarder": null,
+        "name": "DllRegisterServer",
+        "ordinal": 3,
+        "rva": "0x17ddb0"
+      },
+      {
+        "forwarder": null,
+        "name": "DllUnregisterServer",
+        "ordinal": 4,
+        "rva": "0x17ddd0"
+      }
+    ],
+    "imports": {
+      "ADVAPI32.dll": [
+        "RegQueryValueExW",
+        "RegSetValueExW",
+        "RegQueryInfoKeyW",
+        "RegOpenKeyExW",
+        "RegEnumKeyExW",
+        "RegDeleteValueW",
+        "RegDeleteKeyW",
+        "RegCreateKeyExW",
+        "RegCloseKey",
+        "EventSetInformation",
+        "EventUnregister",
+        "EventRegister",
+        "RegDeleteKeyExW",
+        "EventWriteTransfer"
+      ],
+      "KERNEL32.dll": [
+        "FindResourceW",
+        "lstrcmpiW",
+        "MultiByteToWideChar",
+        "GetThreadLocale",
+        "SetThreadLocale",
+        "CloseHandle",
+        "DuplicateHandle",
+        "TryEnterCriticalSection",
+        "SetEvent",
+        "ResetEvent",
+        "CreateEventW",
+        "SizeofResource",
+        "Sleep",
+        "WaitForMultipleObjects",
+        "GetCurrentProcess",
+        "CreateThread",
+        "LocalAlloc",
+        "LocalFree",
+        "PulseEvent",
+        "FormatMessageW",
+        "WaitForSingleObject",
+        "LoadResource",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "LoadLibraryExW",
+        "GetProcAddress",
+        "GetModuleHandleW",
+        "GetModuleFileNameW",
+        "FreeLibrary",
+        "LeaveCriticalSection",
+        "EnterCriticalSection",
+        "EncodePointer",
+        "DeleteCriticalSection",
+        "InitializeCriticalSectionEx",
+        "GetLastError",
+        "RaiseException",
+        "OpenEventW",
+        "DecodePointer",
+        "GetCommandLineW",
+        "GetCommandLineA",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "FindNextFileW",
+        "FindNextFileA",
+        "FindFirstFileExW",
+        "FindFirstFileExA",
+        "FindClose",
+        "GetTimeZoneInformation",
+        "GetFullPathNameA",
+        "GetFullPathNameW",
+        "SetEndOfFile",
+        "SetStdHandle",
+        "SetFilePointerEx",
+        "FlushFileBuffers",
+        "InitializeCriticalSection",
+        "GetProcessHeap",
+        "HeapAlloc",
+        "HeapFree",
+        "OutputDebugStringW",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "GetCurrentDirectoryA",
+        "IsDebuggerPresent",
+        "WideCharToMultiByte",
+        "GetStringTypeW",
+        "SetLastError",
+        "InitializeCriticalSectionAndSpinCount",
+        "TlsAlloc",
+        "TlsGetValue",
+        "TlsSetValue",
+        "TlsFree",
+        "GetSystemTimeAsFileTime",
+        "GetTickCount",
+        "CompareStringW",
+        "LCMapStringW",
+        "GetLocaleInfoW",
+        "GetCPInfo",
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlVirtualUnwind",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "TerminateProcess",
+        "IsProcessorFeaturePresent",
+        "WaitForSingleObjectEx",
+        "GetCurrentProcessId",
+        "GetCurrentThreadId",
+        "InitializeSListHead",
+        "GetStartupInfoW",
+        "RtlPcToFileHeader",
+        "RtlUnwindEx",
+        "InterlockedPushEntrySList",
+        "InterlockedFlushSList",
+        "GetStdHandle",
+        "GetFileType",
+        "GetModuleFileNameA",
+        "GetModuleHandleExW",
+        "WriteConsoleW",
+        "SetEnvironmentVariableA",
+        "SetEnvironmentVariableW",
+        "SetCurrentDirectoryA",
+        "SetCurrentDirectoryW",
+        "GetCurrentDirectoryW",
+        "CreateDirectoryW",
+        "GetFileAttributesExW",
+        "CreateFileW",
+        "ReadFile",
+        "GetConsoleMode",
+        "ReadConsoleW",
+        "WriteFile",
+        "GetConsoleCP",
+        "GetDriveTypeW",
+        "GetFileInformationByHandle",
+        "PeekNamedPipe",
+        "SystemTimeToTzSpecificLocalTime",
+        "FileTimeToSystemTime",
+        "HeapReAlloc",
+        "ExitProcess",
+        "GetCurrentThread",
+        "OutputDebugStringA",
+        "SetConsoleCtrlHandler",
+        "HeapSize",
+        "GetACP",
+        "GetDateFormatW",
+        "GetTimeFormatW",
+        "IsValidLocale",
+        "GetUserDefaultLCID",
+        "EnumSystemLocalesW"
+      ],
+      "OLEAUT32.dll": [
+        "UnRegisterTypeLib",
+        "RegisterTypeLib",
+        "LoadTypeLib",
+        "VarUI4FromStr",
+        "SysStringLen",
+        "SysAllocString",
+        "SysFreeString"
+      ],
+      "USER32.dll": [
+        "CharNextW",
+        "UnregisterClassW"
+      ],
+      "ole32.dll": [
+        "CoTaskMemRealloc",
+        "CoTaskMemAlloc",
+        "StringFromGUID2",
+        "CoCreateInstance",
+        "CoInitializeEx",
+        "PropVariantClear",
+        "CoTaskMemFree",
+        "CLSIDFromString",
+        "StringFromCLSID"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "standalone-driver/RZTHXHPAPO.dll",
+    "pe_format": "PE32+",
+    "sha256": "64eebc3ce32c592720dfe795f13099d5191e64b435f8409f30cc268e8b0ea86c",
+    "version": {
+      "CompanyName": "Windows (R) Win 7 DDK provider",
+      "FileVersion": "10.0.10011.16384",
+      "OriginalFilename": "RZHPAPOPro.Dll",
+      "ProductVersion": "10.0.10011.16384"
+    }
+  },
+  {
+    "bytes": 172024,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [],
+    "imports": {
+      "HAL.dll": [
+        "KeQueryPerformanceCounter"
+      ],
+      "WDFLDR.SYS": [
+        "WdfVersionBind",
+        "WdfVersionUnbind",
+        "WdfVersionBindClass",
+        "WdfVersionUnbindClass"
+      ],
+      "ntoskrnl.exe": [
+        "PoFxCompleteIdleState",
+        "PoFxSetComponentLatency",
+        "PoFxSetComponentResidency",
+        "wcsncmp",
+        "RtlCopyUnicodeString",
+        "RtlFreeUnicodeString",
+        "KeInitializeEvent",
+        "KeClearEvent",
+        "KeSetEvent",
+        "KeWaitForSingleObject",
+        "KeInitializeSpinLock",
+        "KeAcquireSpinLockRaiseToDpc",
+        "KeReleaseSpinLock",
+        "ExFreePoolWithTag",
+        "ExAcquireFastMutex",
+        "ExReleaseFastMutex",
+        "ExQueryDepthSList",
+        "PoFxCompleteIdleCondition",
+        "ExpInterlockedPushEntrySList",
+        "ExInitializeNPagedLookasideList",
+        "ExDeleteNPagedLookasideList",
+        "IoRegisterDeviceInterface",
+        "IoRegisterPlugPlayNotification",
+        "IoUnregisterPlugPlayNotificationEx",
+        "IoSetDeviceInterfacePropertyData",
+        "KeResetEvent",
+        "KeInitializeMutex",
+        "KeReleaseMutex",
+        "IoFreeWorkItem",
+        "IoQueueWorkItem",
+        "ZwCreateFile",
+        "ZwWriteFile",
+        "ZwClose",
+        "_vsnwprintf",
+        "ExFreePool",
+        "ExAllocatePoolWithTag",
+        "RtlAppendUnicodeToString",
+        "MmGetSystemRoutineAddress",
+        "RtlQueryRegistryValues",
+        "ExpInterlockedPopEntrySList",
+        "ExSetTimerResolution",
+        "KeSetTimerEx",
+        "KeCancelTimer",
+        "KeInitializeTimerEx",
+        "KeFlushQueuedDpcs",
+        "__C_specific_handler",
+        "RtlRaiseException",
+        "ExInterlockedInsertTailList",
+        "ExInterlockedRemoveHeadList",
+        "RtlCompareMemory",
+        "KeInitializeDpc",
+        "RtlInitUnicodeString"
+      ],
+      "portcls.sys": [
+        "PcNewMiniport",
+        "PcNewPort",
+        "PcRegisterPhysicalConnection",
+        "PcRegisterSubdevice",
+        "PcAssignPowerFrameworkSettings",
+        "PcGetPhysicalDeviceObject",
+        "PcRegisterAdapterPowerManagement",
+        "PcAddAdapterDevice",
+        "PcDispatchIrp",
+        "PcInitializeAdapterDriver"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "standalone-driver/RZTHXSpatial.sys",
+    "pe_format": "PE32+",
+    "sha256": "015adb5d8d1b92de7c2460303dd75fa60dcc3629b26d056c4911b6b811bebf40",
+    "version": {
+      "CompanyName": "Windows (R) Win 7 DDK provider",
+      "FileVersion": "10.0.10011.16384",
+      "OriginalFilename": "RazerTHXSpatial.sys",
+      "ProductVersion": "10.0.10011.16384"
+    }
+  },
+  {
+    "bytes": 357104,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [],
+    "imports": {
+      "ADVAPI32.dll": [
+        "ControlService",
+        "StartServiceCtrlDispatcherW",
+        "SetServiceStatus",
+        "RegisterServiceCtrlHandlerW",
+        "OpenServiceW",
+        "OpenSCManagerW",
+        "DeleteService",
+        "CreateServiceW",
+        "CloseServiceHandle",
+        "RegEnumKeyExW",
+        "RegDeleteValueW",
+        "RegDeleteKeyW",
+        "ReportEventW",
+        "RegisterEventSourceW",
+        "DeregisterEventSource",
+        "SetEntriesInAclW",
+        "RegSetValueExW",
+        "RegQueryValueExW",
+        "RegQueryInfoKeyW",
+        "RegOpenKeyExW",
+        "RegEnumValueW",
+        "RegCreateKeyExW",
+        "RegCloseKey",
+        "SetSecurityDescriptorDacl",
+        "InitializeSecurityDescriptor",
+        "FreeSid",
+        "AllocateAndInitializeSid"
+      ],
+      "KERNEL32.dll": [
+        "WaitForSingleObject",
+        "Sleep",
+        "CreateThread",
+        "GetCurrentThreadId",
+        "FreeLibrary",
+        "GetModuleFileNameW",
+        "GetModuleHandleW",
+        "GetProcAddress",
+        "LoadLibraryExW",
+        "LoadResource",
+        "SizeofResource",
+        "lstrcmpiW",
+        "FindResourceW",
+        "SetEvent",
+        "OutputDebugStringW",
+        "FlushFileBuffers",
+        "SetStdHandle",
+        "GetProcessHeap",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "GetCommandLineA",
+        "LeaveCriticalSection",
+        "EnterCriticalSection",
+        "GetCommandLineW",
+        "QueryFullProcessImageNameW",
+        "FormatMessageW",
+        "PulseEvent",
+        "LocalFree",
+        "LocalAlloc",
+        "GetTickCount64",
+        "OpenProcess",
+        "ProcessIdToSessionId",
+        "CreateEventW",
+        "InitializeCriticalSection",
+        "QueryPerformanceFrequency",
+        "QueryPerformanceCounter",
+        "CloseHandle",
+        "DeleteCriticalSection",
+        "InitializeCriticalSectionEx",
+        "GetLastError",
+        "CreateFileW",
+        "RaiseException",
+        "DecodePointer",
+        "GetConsoleCP",
+        "GetConsoleMode",
+        "SetFilePointerEx",
+        "WriteConsoleW",
+        "HeapAlloc",
+        "MultiByteToWideChar",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "FindNextFileW",
+        "FindFirstFileExW",
+        "FindClose",
+        "GetACP",
+        "EnumSystemLocalesW",
+        "GetUserDefaultLCID",
+        "IsValidLocale",
+        "GetFileType",
+        "HeapSize",
+        "HeapReAlloc",
+        "WriteFile",
+        "GetStdHandle",
+        "GetModuleHandleExW",
+        "ExitProcess",
+        "RtlUnwindEx",
+        "IsDebuggerPresent",
+        "ResetEvent",
+        "WaitForSingleObjectEx",
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlVirtualUnwind",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "GetCurrentProcess",
+        "TerminateProcess",
+        "IsProcessorFeaturePresent",
+        "GetStartupInfoW",
+        "GetCurrentProcessId",
+        "GetSystemTimeAsFileTime",
+        "InitializeSListHead",
+        "WideCharToMultiByte",
+        "GetStringTypeW",
+        "EncodePointer",
+        "SetLastError",
+        "InitializeCriticalSectionAndSpinCount",
+        "TlsAlloc",
+        "TlsGetValue",
+        "TlsSetValue",
+        "TlsFree",
+        "LCMapStringW",
+        "GetLocaleInfoW",
+        "GetCPInfo",
+        "RtlPcToFileHeader",
+        "HeapFree"
+      ],
+      "OLEAUT32.dll": [
+        "UnRegisterTypeLib",
+        "RegisterTypeLib",
+        "LoadTypeLib",
+        "VarUI4FromStr",
+        "SysStringLen",
+        "SysAllocString",
+        "SysFreeString"
+      ],
+      "RPCRT4.dll": [
+        "I_RpcBindingInqLocalClientPID"
+      ],
+      "SHELL32.dll": [
+        "SHGetFileInfoW"
+      ],
+      "USER32.dll": [
+        "wsprintfW",
+        "LoadStringW",
+        "GetMessageW",
+        "TranslateMessage",
+        "PostThreadMessageW",
+        "CharUpperW",
+        "CharNextW",
+        "MessageBoxW",
+        "DispatchMessageW"
+      ],
+      "VERSION.dll": [
+        "GetFileVersionInfoSizeW",
+        "VerQueryValueW",
+        "GetFileVersionInfoW"
+      ],
+      "ole32.dll": [
+        "CLSIDFromString",
+        "CoRegisterClassObject",
+        "CoResumeClassObjects",
+        "CoAddRefServerProcess",
+        "CoInitializeSecurity",
+        "StringFromGUID2",
+        "CoTaskMemAlloc",
+        "CoTaskMemRealloc",
+        "CoTaskMemFree",
+        "CoCreateInstance",
+        "CoInitializeEx",
+        "CoReleaseServerProcess",
+        "CoUninitialize",
+        "CoRevokeClassObject"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "standalone-driver/RZTHXService.exe",
+    "pe_format": "PE32+",
+    "sha256": "b4ef487363d32fa8085aff077084f0bde6be8cd6974b2ab638db4f04224eaa00",
+    "version": {
+      "CompanyName": "Razer",
+      "FileVersion": "1.0.0.1",
+      "OriginalFilename": "RzThxService.exe",
+      "ProductVersion": "1.0.0.1"
+    }
+  },
+  {
+    "bytes": 1490672,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [
+      {
+        "forwarder": null,
+        "name": "??0THXService@@AEAA@XZ",
+        "ordinal": 1,
+        "rva": "0x16ee0"
+      },
+      {
+        "forwarder": null,
+        "name": "??1THXService@@AEAA@XZ",
+        "ordinal": 2,
+        "rva": "0x16fe0"
+      },
+      {
+        "forwarder": null,
+        "name": "??4THXInternal@@QEAAAEAV0@$$QEAV0@@Z",
+        "ordinal": 3,
+        "rva": "0x12350"
+      },
+      {
+        "forwarder": null,
+        "name": "??4THXInternal@@QEAAAEAV0@AEBV0@@Z",
+        "ordinal": 4,
+        "rva": "0x12350"
+      },
+      {
+        "forwarder": null,
+        "name": "?__autoclassinit2@THXService@@QEAAX_K@Z",
+        "ordinal": 5,
+        "rva": "0x16d20"
+      },
+      {
+        "forwarder": null,
+        "name": "?addCustomPreset@THXService@@QEAAHAEBV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@PEBDI@Z",
+        "ordinal": 6,
+        "rva": "0x1a300"
+      },
+      {
+        "forwarder": null,
+        "name": "?check@THXService@@SA_NXZ",
+        "ordinal": 7,
+        "rva": "0x16de0"
+      },
+      {
+        "forwarder": null,
+        "name": "?get@THXService@@SAPEAV1@XZ",
+        "ordinal": 8,
+        "rva": "0x16e30"
+      },
+      {
+        "forwarder": null,
+        "name": "?getAudioStreams@THXService@@QEAAXPEAPEAUTHXAudioStream@@AEAH@Z",
+        "ordinal": 9,
+        "rva": "0x19f40"
+      },
+      {
+        "forwarder": null,
+        "name": "?getCustomPresets@THXService@@QEAAHAEAV?$map@HV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@U?$less@H@2@V?$allocator@U?$pair@$$CBHV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@std@@@2@@std@@@Z",
+        "ordinal": 10,
+        "rva": "0x1a5c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getDeviceList@THXService@@QEAAXPEAPEAUTHXAudioDevice_@@AEAH@Z",
+        "ordinal": 11,
+        "rva": "0x1a000"
+      },
+      {
+        "forwarder": null,
+        "name": "?getDeviceVolume@THXService@@QEAAMXZ",
+        "ordinal": 12,
+        "rva": "0x1a290"
+      },
+      {
+        "forwarder": null,
+        "name": "?getExtendedData@THXInternal@@SAPEAXH@Z",
+        "ordinal": 13,
+        "rva": "0x23320"
+      },
+      {
+        "forwarder": null,
+        "name": "?getFloatSetting@THXService@@QEAA_NW4THX_SETTING@@HHPEAM@Z",
+        "ordinal": 14,
+        "rva": "0x194d0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getOutputDevice@THXService@@QEAA_NAEAH_N@Z",
+        "ordinal": 15,
+        "rva": "0x1a110"
+      },
+      {
+        "forwarder": null,
+        "name": "?getRenderMode@THXInternal@@SA?AW4RenderMode@@XZ",
+        "ordinal": 16,
+        "rva": "0x235a0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getSelectedStream@THXService@@QEBAHXZ",
+        "ordinal": 17,
+        "rva": "0x175c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?getStreamLevels@THXService@@QEAAXHHAEAV?$vector@MV?$allocator@M@std@@@std@@@Z",
+        "ordinal": 18,
+        "rva": "0x19d90"
+      },
+      {
+        "forwarder": null,
+        "name": "?loadPreset@THXInternal@@SAXHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "ordinal": 19,
+        "rva": "0x234a0"
+      },
+      {
+        "forwarder": null,
+        "name": "?release@THXService@@SAXXZ",
+        "ordinal": 20,
+        "rva": "0x16e70"
+      },
+      {
+        "forwarder": null,
+        "name": "?selectStream@THXService@@QEAA_NH@Z",
+        "ordinal": 21,
+        "rva": "0x17030"
+      },
+      {
+        "forwarder": null,
+        "name": "?selectStream@THXService@@QEAA_NV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z",
+        "ordinal": 22,
+        "rva": "0x17300"
+      },
+      {
+        "forwarder": null,
+        "name": "?sendChanges@THXService@@QEAA_NXZ",
+        "ordinal": 23,
+        "rva": "0x175e0"
+      },
+      {
+        "forwarder": null,
+        "name": "?setDelegate@THXService@@QEAAXPEAVTHXServiceDelegate@@@Z",
+        "ordinal": 24,
+        "rva": "0x16fd0"
+      },
+      {
+        "forwarder": null,
+        "name": "?setDeviceVolume@THXService@@QEAAXM@Z",
+        "ordinal": 25,
+        "rva": "0x1a2e0"
+      },
+      {
+        "forwarder": null,
+        "name": "?setExtendedDataChanged@THXInternal@@SAXH@Z",
+        "ordinal": 26,
+        "rva": "0x233e0"
+      },
+      {
+        "forwarder": null,
+        "name": "?setFloatSetting@THXService@@QEAA_NW4THX_SETTING@@HHM@Z",
+        "ordinal": 27,
+        "rva": "0x17ad0"
+      },
+      {
+        "forwarder": null,
+        "name": "?setListenerOrientation@THXService@@QEAA_NMMM@Z",
+        "ordinal": 28,
+        "rva": "0x19f10"
+      },
+      {
+        "forwarder": null,
+        "name": "?setOutputDevice@THXService@@QEAA_NH_N@Z",
+        "ordinal": 29,
+        "rva": "0x1a0c0"
+      },
+      {
+        "forwarder": null,
+        "name": "?setRenderMode@THXInternal@@SAXW4RenderMode@@@Z",
+        "ordinal": 30,
+        "rva": "0x23500"
+      }
+    ],
+    "imports": {
+      "ADVAPI32.dll": [
+        "RegOpenKeyExW",
+        "RegQueryValueExW",
+        "RegCloseKey"
+      ],
+      "KERNEL32.dll": [
+        "InitializeCriticalSectionEx",
+        "GetLastError",
+        "RaiseException",
+        "DecodePointer",
+        "DeleteCriticalSection",
+        "WaitForMultipleObjects",
+        "OpenEventW",
+        "CreateEventW",
+        "Sleep",
+        "OutputDebugStringW",
+        "SetEvent",
+        "GlobalAlloc",
+        "GetEnvironmentStringsW",
+        "CloseHandle",
+        "LocalFree",
+        "GetModuleHandleW",
+        "FormatMessageA",
+        "InitializeCriticalSection",
+        "EnterCriticalSection",
+        "LeaveCriticalSection",
+        "MultiByteToWideChar",
+        "GetCommandLineW",
+        "GetCommandLineA",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "FindNextFileA",
+        "FindFirstFileExA",
+        "FreeEnvironmentStringsW",
+        "HeapSize",
+        "GlobalFree",
+        "CreateTimerQueue",
+        "FindClose",
+        "GetProcessHeap",
+        "SetFilePointerEx",
+        "SetStdHandle",
+        "FlushFileBuffers",
+        "TryEnterCriticalSection",
+        "GetCurrentThreadId",
+        "DuplicateHandle",
+        "WaitForSingleObjectEx",
+        "GetCurrentProcess",
+        "GetCurrentThread",
+        "GetExitCodeThread",
+        "WideCharToMultiByte",
+        "QueryPerformanceCounter",
+        "SetLastError",
+        "InitializeCriticalSectionAndSpinCount",
+        "TlsAlloc",
+        "TlsGetValue",
+        "TlsSetValue",
+        "TlsFree",
+        "GetSystemTimeAsFileTime",
+        "GetTickCount",
+        "GetProcAddress",
+        "EncodePointer",
+        "LCMapStringW",
+        "GetStringTypeW",
+        "GetCPInfo",
+        "ResetEvent",
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlVirtualUnwind",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "TerminateProcess",
+        "IsProcessorFeaturePresent",
+        "IsDebuggerPresent",
+        "GetStartupInfoW",
+        "GetCurrentProcessId",
+        "InitializeSListHead",
+        "SignalObjectAndWait",
+        "SwitchToThread",
+        "CreateThread",
+        "SetThreadPriority",
+        "GetThreadPriority",
+        "GetLogicalProcessorInformation",
+        "CreateTimerQueueTimer",
+        "ChangeTimerQueueTimer",
+        "DeleteTimerQueueTimer",
+        "GetNumaHighestNodeNumber",
+        "GetProcessAffinityMask",
+        "SetThreadAffinityMask",
+        "RegisterWaitForSingleObject",
+        "UnregisterWait",
+        "GetThreadTimes",
+        "FreeLibrary",
+        "FreeLibraryAndExitThread",
+        "GetModuleFileNameW",
+        "GetModuleHandleA",
+        "LoadLibraryExW",
+        "GetVersionExW",
+        "VirtualAlloc",
+        "VirtualFree",
+        "VirtualProtect",
+        "ReleaseSemaphore",
+        "InterlockedPopEntrySList",
+        "InterlockedPushEntrySList",
+        "InterlockedFlushSList",
+        "QueryDepthSList",
+        "UnregisterWaitEx",
+        "LoadLibraryW",
+        "RtlPcToFileHeader",
+        "RtlUnwindEx",
+        "GetStdHandle",
+        "GetFileType",
+        "GetModuleFileNameA",
+        "GetModuleHandleExW",
+        "WriteConsoleW",
+        "CreateFileW",
+        "GetConsoleMode",
+        "WriteFile",
+        "GetConsoleCP",
+        "HeapAlloc",
+        "HeapFree",
+        "ExitThread",
+        "HeapReAlloc",
+        "ExitProcess",
+        "GetACP"
+      ],
+      "SHELL32.dll": [
+        "ExtractIconExW"
+      ],
+      "USER32.dll": [
+        "wsprintfW"
+      ],
+      "VERSION.dll": [
+        "GetFileVersionInfoSizeW",
+        "GetFileVersionInfoW",
+        "VerQueryValueW"
+      ],
+      "ole32.dll": [
+        "CoCreateInstance",
+        "CoUninitialize",
+        "CoInitializeEx",
+        "CoTaskMemFree",
+        "PropVariantClear"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "standalone-driver/THXServiceApi.dll",
+    "pe_format": "PE32+",
+    "sha256": "ce4828633f16b21eb7a08d10f76570c10da7713f565c40684ef6d32fbe7414a5",
+    "version": {}
+  },
+  {
+    "bytes": 497904,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [
+      {
+        "forwarder": null,
+        "name": "GetAppEnginePath",
+        "ordinal": 1,
+        "rva": "0x5380"
+      },
+      {
+        "forwarder": null,
+        "name": "SetAllocator",
+        "ordinal": 2,
+        "rva": "0x3de0"
+      },
+      {
+        "forwarder": null,
+        "name": "SetEventInterface",
+        "ordinal": 3,
+        "rva": "0x3d80"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_AddCustomPreset",
+        "ordinal": 5,
+        "rva": "0x5a60"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_AddCustomPreset2",
+        "ordinal": 4,
+        "rva": "0x5cc0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetAudioStreams",
+        "ordinal": 6,
+        "rva": "0x5230"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetCustomPresets",
+        "ordinal": 7,
+        "rva": "0x5790"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetDeviceList",
+        "ordinal": 8,
+        "rva": "0x4730"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetDeviceVolume",
+        "ordinal": 9,
+        "rva": "0x4990"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetFloatSetting",
+        "ordinal": 10,
+        "rva": "0x4b50"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetOutputDevice",
+        "ordinal": 11,
+        "rva": "0x4910"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetSelectedStream",
+        "ordinal": 12,
+        "rva": "0x4ef0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetStreamLevels",
+        "ordinal": 13,
+        "rva": "0x50c0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetVersion",
+        "ordinal": 14,
+        "rva": "0x45f0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_Initialize",
+        "ordinal": 15,
+        "rva": "0x3e00"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_IsActive",
+        "ordinal": 16,
+        "rva": "0x4a70"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SelectAppEngineStream",
+        "ordinal": 17,
+        "rva": "0x5680"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SelectStream",
+        "ordinal": 18,
+        "rva": "0x4d30"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SelectStreamByAppPath",
+        "ordinal": 19,
+        "rva": "0x5540"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SelectStreamW",
+        "ordinal": 20,
+        "rva": "0x4dd0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SendChanges",
+        "ordinal": 21,
+        "rva": "0x4f70"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SetDeviceVolume",
+        "ordinal": 22,
+        "rva": "0x4a00"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SetFloatSetting",
+        "ordinal": 23,
+        "rva": "0x4aa0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SetListenerOrientation",
+        "ordinal": 24,
+        "rva": "0x4ff0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SetOutputDevice",
+        "ordinal": 25,
+        "rva": "0x4880"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_Terminate",
+        "ordinal": 26,
+        "rva": "0x3ee0"
+      }
+    ],
+    "imports": {
+      "KERNEL32.dll": [
+        "CreateFileW",
+        "CreateThread",
+        "OutputDebugStringA",
+        "OutputDebugStringW",
+        "SetUnhandledExceptionFilter",
+        "GetCurrentProcessId",
+        "GetCurrentThreadId",
+        "GetLocalTime",
+        "WideCharToMultiByte",
+        "DecodePointer",
+        "RaiseException",
+        "GetLastError",
+        "InitializeCriticalSectionEx",
+        "DeleteCriticalSection",
+        "GetModuleFileNameW",
+        "MultiByteToWideChar",
+        "FindFirstFileExA",
+        "FindClose",
+        "GetStringTypeW",
+        "WaitForSingleObjectEx",
+        "CloseHandle",
+        "WriteConsoleW",
+        "FlushFileBuffers",
+        "SetFilePointerEx",
+        "GetConsoleMode",
+        "GetConsoleCP",
+        "WriteFile",
+        "SetStdHandle",
+        "HeapReAlloc",
+        "HeapSize",
+        "SetConsoleCtrlHandler",
+        "GetProcessHeap",
+        "SetEnvironmentVariableW",
+        "SetEnvironmentVariableA",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "GetCommandLineW",
+        "GetCommandLineA",
+        "GetCPInfo",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "FindNextFileW",
+        "FindNextFileA",
+        "EnumSystemLocalesW",
+        "GetUserDefaultLCID",
+        "IsValidLocale",
+        "GetLocaleInfoW",
+        "LCMapStringW",
+        "CompareStringW",
+        "FindFirstFileExW",
+        "GetTimeFormatW",
+        "GetDateFormatW",
+        "GetFileType",
+        "GetStdHandle",
+        "GetACP",
+        "GetCurrentThread",
+        "HeapAlloc",
+        "HeapFree",
+        "GetModuleFileNameA",
+        "GetModuleHandleExW",
+        "ExitProcess",
+        "LoadLibraryExW",
+        "GetProcAddress",
+        "FreeLibrary",
+        "RtlUnwindEx",
+        "RtlPcToFileHeader",
+        "InterlockedPushEntrySList",
+        "InterlockedFlushSList",
+        "SetLastError",
+        "EncodePointer",
+        "InitializeCriticalSectionAndSpinCount",
+        "TlsAlloc",
+        "TlsGetValue",
+        "TlsSetValue",
+        "TlsFree"
+      ],
+      "OLEAUT32.dll": [
+        "SysFreeString",
+        "SysAllocStringLen"
+      ],
+      "THXServiceApi.dll": [
+        "?setDeviceVolume@THXService@@QEAAXM@Z",
+        "?getDeviceVolume@THXService@@QEAAMXZ",
+        "?getOutputDevice@THXService@@QEAA_NAEAH_N@Z",
+        "?setOutputDevice@THXService@@QEAA_NH_N@Z",
+        "?getDeviceList@THXService@@QEAAXPEAPEAUTHXAudioDevice_@@AEAH@Z",
+        "?getAudioStreams@THXService@@QEAAXPEAPEAUTHXAudioStream@@AEAH@Z",
+        "?getStreamLevels@THXService@@QEAAXHHAEAV?$vector@MV?$allocator@M@std@@@std@@@Z",
+        "?setListenerOrientation@THXService@@QEAA_NMMM@Z",
+        "?addCustomPreset@THXService@@QEAAHAEBV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@PEBDI@Z",
+        "?setFloatSetting@THXService@@QEAA_NW4THX_SETTING@@HHM@Z",
+        "?sendChanges@THXService@@QEAA_NXZ",
+        "?selectStream@THXService@@QEAA_NV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z",
+        "?selectStream@THXService@@QEAA_NH@Z",
+        "?setDelegate@THXService@@QEAAXPEAVTHXServiceDelegate@@@Z",
+        "?release@THXService@@SAXXZ",
+        "?get@THXService@@SAPEAV1@XZ",
+        "?check@THXService@@SA_NXZ",
+        "?getCustomPresets@THXService@@QEAAHAEAV?$map@HV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@U?$less@H@2@V?$allocator@U?$pair@$$CBHV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@std@@@2@@std@@@Z",
+        "?getFloatSetting@THXService@@QEAA_NW4THX_SETTING@@HHPEAM@Z",
+        "?getSelectedStream@THXService@@QEBAHXZ"
+      ],
+      "USER32.dll": [
+        "UnregisterClassW"
+      ],
+      "api-ms-win-core-debug-l1-1-1.dll": [
+        "IsDebuggerPresent"
+      ],
+      "api-ms-win-core-errorhandling-l1-1-1.dll": [
+        "UnhandledExceptionFilter"
+      ],
+      "api-ms-win-core-interlocked-l1-2-0.dll": [
+        "InitializeSListHead"
+      ],
+      "api-ms-win-core-libraryloader-l1-2-0.dll": [
+        "GetModuleHandleW"
+      ],
+      "api-ms-win-core-processthreads-l1-1-2.dll": [
+        "IsProcessorFeaturePresent",
+        "TerminateProcess",
+        "GetStartupInfoW",
+        "GetCurrentProcess"
+      ],
+      "api-ms-win-core-profile-l1-1-0.dll": [
+        "QueryPerformanceCounter"
+      ],
+      "api-ms-win-core-rtlsupport-l1-2-0.dll": [
+        "RtlCaptureContext",
+        "RtlLookupFunctionEntry",
+        "RtlVirtualUnwind"
+      ],
+      "api-ms-win-core-synch-l1-2-0.dll": [
+        "LeaveCriticalSection",
+        "EnterCriticalSection"
+      ],
+      "api-ms-win-core-sysinfo-l1-2-1.dll": [
+        "GetSystemTimeAsFileTime"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "zip/nommo-thx-production-payload/ThxNativeFull.dll",
+    "pe_format": "PE32+",
+    "sha256": "56622429333e16e2690c462d58e21f40b40bf6622ff10f624f1a5511122fcb47",
+    "version": {
+      "CompanyName": "Razer Inc.",
+      "FileVersion": "1.0.7.0",
+      "OriginalFilename": "thxNativeFull.dll",
+      "ProductVersion": "1.0.7.0"
+    }
+  },
+  {
+    "bytes": 452432,
+    "delay_imports": {},
+    "exported_clsids": {},
+    "exports": [
+      {
+        "forwarder": null,
+        "name": "SetAllocator",
+        "ordinal": 1,
+        "rva": "0x4610"
+      },
+      {
+        "forwarder": null,
+        "name": "SetEventInterface",
+        "ordinal": 2,
+        "rva": "0x45b0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_EnableProcessing",
+        "ordinal": 3,
+        "rva": "0x4d70"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_EnableVirtualSurround",
+        "ordinal": 4,
+        "rva": "0x4e40"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetDeviceList",
+        "ordinal": 5,
+        "rva": "0x4a30"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetDeviceVolume",
+        "ordinal": 6,
+        "rva": "0x4c90"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetOutputDevice",
+        "ordinal": 7,
+        "rva": "0x4c10"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_GetVersion",
+        "ordinal": 8,
+        "rva": "0x48f0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_Initialize",
+        "ordinal": 9,
+        "rva": "0x4630"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_IsActive",
+        "ordinal": 10,
+        "rva": "0x4f20"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_IsProcessingEnabled",
+        "ordinal": 11,
+        "rva": "0x4dd0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_IsVirtualSurroundEnabled",
+        "ordinal": 12,
+        "rva": "0x4eb0"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SetDeviceVolume",
+        "ordinal": 13,
+        "rva": "0x4d00"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_SetOutputDevice",
+        "ordinal": 14,
+        "rva": "0x4b80"
+      },
+      {
+        "forwarder": null,
+        "name": "THX_Terminate",
+        "ordinal": 15,
+        "rva": "0x46f0"
+      }
+    ],
+    "imports": {
+      "KERNEL32.dll": [
+        "CreateThread",
+        "ExitProcess",
+        "WaitForSingleObjectEx",
+        "WriteConsoleW",
+        "FlushFileBuffers",
+        "SetFilePointerEx",
+        "GetConsoleMode",
+        "GetConsoleCP",
+        "CreateFileW",
+        "GetTempPathW",
+        "OutputDebugStringA",
+        "OutputDebugStringW",
+        "DecodePointer",
+        "CloseHandle",
+        "RaiseException",
+        "SetUnhandledExceptionFilter",
+        "GetLastError",
+        "InitializeCriticalSectionEx",
+        "DeleteCriticalSection",
+        "GetCurrentProcess",
+        "GetCurrentProcessId",
+        "GetCurrentThreadId",
+        "GetLocalTime",
+        "GetModuleFileNameA",
+        "GetModuleFileNameW",
+        "GetProcAddress",
+        "LoadLibraryA",
+        "LoadLibraryW",
+        "GetPrivateProfileIntW",
+        "WideCharToMultiByte",
+        "LoadLibraryExW",
+        "FreeLibrary",
+        "WriteFile",
+        "SetStdHandle",
+        "GetStringTypeW",
+        "SetConsoleCtrlHandler",
+        "GetProcessHeap",
+        "SetEnvironmentVariableW",
+        "SetEnvironmentVariableA",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "GetCommandLineW",
+        "GetCommandLineA",
+        "GetCPInfo",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "FindNextFileW",
+        "FindNextFileA",
+        "FindFirstFileExW",
+        "FindFirstFileExA",
+        "FindClose",
+        "HeapReAlloc",
+        "HeapSize",
+        "EnumSystemLocalesW",
+        "GetUserDefaultLCID",
+        "IsValidLocale",
+        "GetLocaleInfoW",
+        "LCMapStringW",
+        "CompareStringW",
+        "GetTimeFormatW",
+        "GetDateFormatW",
+        "GetFileType",
+        "GetStdHandle",
+        "TlsFree",
+        "GetACP",
+        "GetCurrentThread",
+        "HeapAlloc",
+        "HeapFree",
+        "MultiByteToWideChar",
+        "RtlUnwindEx",
+        "RtlPcToFileHeader",
+        "InterlockedPushEntrySList",
+        "InterlockedFlushSList",
+        "SetLastError",
+        "EncodePointer",
+        "InitializeCriticalSectionAndSpinCount",
+        "TlsAlloc",
+        "TlsGetValue",
+        "TlsSetValue",
+        "GetModuleHandleExW"
+      ],
+      "OLEAUT32.dll": [
+        "SysFreeString"
+      ],
+      "SHELL32.dll": [
+        "SHGetSpecialFolderPathW"
+      ],
+      "SHLWAPI.dll": [
+        "PathAddBackslashW",
+        "PathAppendW"
+      ],
+      "THXServiceApiLite.dll": [
+        "?getDeviceList@THXServiceLite@@QEAAXPEAPEAUTHXAudioDevice_@@AEAH@Z",
+        "?setDeviceVolume@THXServiceLite@@QEAAXM@Z",
+        "?setDelegate@THXServiceLite@@QEAAXPEAVTHXServiceLiteDelegate@@@Z",
+        "?isVirtualSurroundEnabled@THXServiceLite@@QEAA_NXZ",
+        "?setOutputDevice@THXServiceLite@@QEAA_NH_N@Z",
+        "?isProcessingEnabled@THXServiceLite@@QEAA_NXZ",
+        "?enableProcessing@THXServiceLite@@QEAAX_N@Z",
+        "?release@THXServiceLite@@SAXXZ",
+        "?get@THXServiceLite@@SAPEAV1@XZ",
+        "?check@THXServiceLite@@SA_NXZ",
+        "?getOutputDevice@THXServiceLite@@QEAA_NAEAH_N@Z",
+        "?enableVirtualSurround@THXServiceLite@@QEAAX_N@Z",
+        "?getDeviceVolume@THXServiceLite@@QEAAMXZ"
+      ],
+      "USER32.dll": [
+        "wsprintfW",
+        "UnregisterClassW"
+      ],
+      "api-ms-win-core-debug-l1-1-1.dll": [
+        "IsDebuggerPresent"
+      ],
+      "api-ms-win-core-errorhandling-l1-1-1.dll": [
+        "UnhandledExceptionFilter"
+      ],
+      "api-ms-win-core-interlocked-l1-2-0.dll": [
+        "InitializeSListHead"
+      ],
+      "api-ms-win-core-libraryloader-l1-2-0.dll": [
+        "GetModuleHandleW"
+      ],
+      "api-ms-win-core-processthreads-l1-1-2.dll": [
+        "TerminateProcess",
+        "GetStartupInfoW",
+        "IsProcessorFeaturePresent"
+      ],
+      "api-ms-win-core-profile-l1-1-0.dll": [
+        "QueryPerformanceCounter"
+      ],
+      "api-ms-win-core-rtlsupport-l1-2-0.dll": [
+        "RtlLookupFunctionEntry",
+        "RtlCaptureContext",
+        "RtlVirtualUnwind"
+      ],
+      "api-ms-win-core-synch-l1-2-0.dll": [
+        "EnterCriticalSection",
+        "LeaveCriticalSection"
+      ],
+      "api-ms-win-core-sysinfo-l1-2-1.dll": [
+        "GetSystemTimeAsFileTime"
+      ]
+    },
+    "machine": "IMAGE_FILE_MACHINE_AMD64",
+    "path": "zip/nommo-thx-production-payload/ThxNativeLite.dll",
+    "pe_format": "PE32+",
+    "sha256": "e39f4902b317a4e1f02dad8ababe46eb555be328cc9112cf459b20b2f84903b3",
+    "version": {
+      "CompanyName": "Razer, Inc.",
+      "FileVersion": "1.0.0.24",
+      "OriginalFilename": "ThxNativeLite.dll",
+      "ProductVersion": "1.0.0.24"
+    }
+  }
+]

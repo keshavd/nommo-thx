@@ -1,0 +1,67 @@
+{
+  "RazerAppEngineSetup-v4.0.896.exe": {
+    "bytes": 227232264,
+    "manifest_md5": "9af952e1809cb8701f8013936148888c",
+    "sha256": "a8314ba4ef6124a0a5f6af32654bced378e90b28662cdd198c07fac05ef6bac7",
+    "url": "https://manifest-assets.razersynapse.com/1793184501MzUifyGfRazerAppEngineSetup-v4.0.896.exe",
+    "version": "4.0.896"
+  },
+  "RazerSynapse4-Web-v4.0.896.exe": {
+    "bytes": 3254824,
+    "manifest_md5": "1dc2daebd76818b387b9f4bd344fb202",
+    "sha256": "b3cc5a938ef489126790b23d00e8fbc63f7b0027cc88f0517c636f51bdc4b3da",
+    "url": "https://manifest-assets.razersynapse.com/17931846021RqzQhkfRazerSynapse4-Web-v4.0.896.exe",
+    "version": "4.0.896"
+  },
+  "RazerSynapseInstaller.exe": {
+    "bytes": 14923464,
+    "sha256": "e4eabf1a0cf030b773a1a14ed22f4cb337c5f85638863260215b6315d83eb570",
+    "url": "https://dl.razerzone.com/drivers/Synapse4/RazerSynapseInstaller.exe"
+  },
+  "THXSpatialAudioSetup-v2.0.1.21.exe": {
+    "bytes": 130520168,
+    "manifest_md5": "064f02831a0b81bf23d4a327feddb943",
+    "sha256": "6279bdcc232a5c75768d2db2391aa48297d644293cc5f609949381b082f6da88",
+    "url": "https://manifest-assets.razersynapse.com/1767852671ylY8NWN2THXSpatialAudioSetup-v2.0.1.21.exe",
+    "version": "2.0.1.21"
+  },
+  "razer-detect-manager-manifest.json": {
+    "bytes": 154,
+    "sha256": "7b1627e8dfdc503bf9330919b5a2670556b7f93d26025a1324f6d0f91ea6c319",
+    "url": "https://manifest-assets.razersynapse.com/lwi/manifest.json"
+  },
+  "razer-discovery.json": {
+    "bytes": 54,
+    "sha256": "909c373c6ef360640b056ae85c996c94439e13423a106077a1a2a960ecc5b69e",
+    "url": "https://discovery3.razerapi.com/api/v1/endpoints"
+  },
+  "razer-windows-production-manifest.json": {
+    "bytes": 35020,
+    "sha256": "0d2c457b22ee0bd6b68992464538ec1716ce6817750a278202d826be3a1b6ab8",
+    "url": "https://manifest3.razerapi.com/api/v1/releases/fGWFx8cI/tags/prod/products?os=WINDOWS&osver=11&arch=64&mfr=Generic-MFR&model=Generic-MDL0&sku=Generic-SKU&l=en-US"
+  },
+  "thx-apo-catalog-3.2.6.cab": {
+    "bytes": 3826190,
+    "catalog_update_id": "8e5a15da-7c7e-43c9-aaa2-234c98df74c1",
+    "catalog_url": "https://www.catalog.update.microsoft.com/ScopedViewInline.aspx?updateid=8e5a15da-7c7e-43c9-aaa2-234c98df74c1",
+    "countersignature_time_utc": "2024-10-16T15:56:37Z",
+    "sha256": "92a4b16c3191395cd972c8d5611cc5e7eac52aab2d518b8475aba2b0f9587d71",
+    "url": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/driver/drvs/2024/12/3f76b085-d094-4d63-bcbc-7874ef5ff717_b46fbe7a968af1c48fd82bf2a0d3e8d909257186.cab"
+  },
+  "thx-config-catalog-3.2.6.cab": {
+    "bytes": 3875248,
+    "catalog_update_id": "d6bab01c-18f4-4241-a1a6-88eb809c9ec2",
+    "catalog_url": "https://www.catalog.update.microsoft.com/ScopedViewInline.aspx?updateid=d6bab01c-18f4-4241-a1a6-88eb809c9ec2",
+    "countersignature_time_utc": "2024-10-16T15:58:51Z",
+    "sha256": "adb222167c142d4110c1fc01a2e320b5a891682f568f0f13ea482df6a33c72d2",
+    "url": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/driver/drvs/2024/12/e5651105-af4e-4b55-85be-e4c450cc8759_e5d96079baf33f79d4ac7da0d2da597ff4e49fbc.cab"
+  },
+  "thx-service-catalog-3.2.6.cab": {
+    "bytes": 1270899,
+    "catalog_update_id": "e861150f-6e3b-4fb1-8c16-929264bddadd",
+    "catalog_url": "https://www.catalog.update.microsoft.com/ScopedViewInline.aspx?updateid=e861150f-6e3b-4fb1-8c16-929264bddadd",
+    "countersignature_time_utc": "2024-10-16T15:56:39Z",
+    "sha256": "481b2f49933e80e1637336bfe84194e2f946e00bd9ddbeee9ac7088b9718ac1b",
+    "url": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/driver/drvs/2024/12/4bf956ba-5602-4fe3-806a-4911074d91cb_d12d1a15777826450e2f80a55af810a1641cbb67.cab"
+  }
+}
