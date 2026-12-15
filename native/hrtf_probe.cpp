@@ -1,15 +1,17 @@
 #include "hrtf.hpp"
+#include "vsimpl.hpp"
 
 #include <algorithm>
 #include <array>
 #include <cmath>
 #include <fstream>
 #include <iostream>
+#include <iterator>
 #include <stdexcept>
 #include <string>
 
 #ifdef __APPLE__
-#include "accelerate_dft.hpp"
+#include "vsimpl_accelerate.hpp"
 #else
 extern "C" {
 void* fftwf_plan_dft_1d(int bins, float (*input)[2], float (*output)[2], int sign, unsigned flags);
@@ -20,7 +22,7 @@ void fftwf_destroy_plan(void* plan);
 
 namespace {
 
-constexpr std::size_t frames = 512;
+constexpr auto frames = thx_interop::VsImpl2019Cached::block_frames;
 constexpr std::size_t spectrum_size = frames * 4;
 using Spectrum = std::array<float, spectrum_size>;
 using Block = std::array<float, frames>;
@@ -193,15 +195,72 @@ int compare(char** argv) {
     return spectral_error.peak <= spectrum_limit && audio_error.peak <= pcm_limit ? 0 : 2;
 }
 
+std::vector<char> load_asset(const char* path) {
+    std::ifstream file(path, std::ios::binary);
+    if (!file) throw std::runtime_error("could not open VSImpl2019 asset");
+    return {std::istreambuf_iterator<char>(file), std::istreambuf_iterator<char>()};
+}
+
+int render_cached(int argc, char** argv) {
+    const auto directions = load_asset(argv[2]);
+    const auto filters = load_asset(argv[3]);
+    const auto room = load_asset(argv[4]);
+    const thx_interop::ProfileAsset assets[]{
+        {thx_interop::vsimpl_directions_asset, std::as_bytes(std::span(directions))},
+        {thx_interop::vsimpl_filters_asset, std::as_bytes(std::span(filters))},
+        {thx_interop::vsimpl_room_asset, std::as_bytes(std::span(room))}};
+    const auto cicp = static_cast<std::uint32_t>(std::stoul(argv[5]));
+    thx_interop::ProfileSource profile{{}, assets, {}, {}};
+#ifdef __APPLE__
+    thx_interop::AccelerateVsImpl2019 core(profile, cicp);
+#else
+    ProbeTransform forward(true), inverse(false);
+    thx_interop::VsImpl2019Cached core(profile, cicp, forward.executor(), inverse.executor());
+#endif
+    std::ifstream file(argv[6], std::ios::binary);
+    std::ofstream output(argv[7], std::ios::binary);
+    if (!file || !output) return 1;
+
+    const auto channels = core.format().input_channels;
+    std::array<Block, 8> planar{};
+    std::array<const float*, 8> planes{};
+    for (std::size_t channel = 0; channel < channels; ++channel) planes[channel] = planar[channel].data();
+    Block left{}, right{};
+    std::vector<float> interleaved(frames * channels);
+    const auto pose_block = argc == 13 ? std::stoul(argv[8]) : 0;
+    std::size_t block_index = 0;
+    while (file.read(reinterpret_cast<char*>(interleaved.data()), interleaved.size() * sizeof(float)) || file.gcount()) {
+        const auto samples = static_cast<std::size_t>(file.gcount()) / sizeof(float);
+        if (file.gcount() % (channels * sizeof(float))) return 1;
+        const auto count = samples / channels;
+        for (std::size_t channel = 0; channel < channels; ++channel) {
+            for (std::size_t i = 0; i < count; ++i) planar[channel][i] = interleaved[channels * i + channel];
+            std::fill(planar[channel].begin() + count, planar[channel].end(), 0.0f);
+        }
+        if (argc == 13 && block_index == pose_block &&
+            !core.set_head_rotation({std::stof(argv[9]), std::stof(argv[10]), std::stof(argv[11]), std::stof(argv[12])})) return 1;
+        if (!core.process(std::span{planes}.first(channels), {left.data(), right.data()})) return 1;
+        for (std::size_t i = 0; i < count; ++i) {
+            interleaved[2 * i] = left[i];
+            interleaved[2 * i + 1] = right[i];
+        }
+        output.write(reinterpret_cast<const char*>(interleaved.data()), count * 2 * sizeof(float));
+        if (!output) return 1;
+        ++block_index;
+    }
+    output.close();
+    return file.bad() || !output ? 1 : 0;
+}
+
 } // namespace
 
 int main(int argc, char** argv) {
-    if (argc != 6) {
-        std::cerr << "usage: hrtf_probe GEOMETRY FILTERS DIRECT_PCM SPECTRUM_TOLERANCE PCM_TOLERANCE\n";
-        return 1;
-    }
     try {
-        return compare(argv);
+        if (argc == 6) return compare(argv);
+        if ((argc == 8 || argc == 13) && std::string_view(argv[1]) == "--render") return render_cached(argc, argv);
+        std::cerr << "usage: hrtf_probe GEOMETRY FILTERS DIRECT_PCM SPECTRUM_TOLERANCE PCM_TOLERANCE\n"
+                  << "       hrtf_probe --render GEOMETRY FILTERS ROOM CICP INPUT_RAW OUTPUT_RAW [BLOCK X Y Z W]\n";
+        return 1;
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;

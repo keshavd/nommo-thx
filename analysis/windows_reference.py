@@ -22,6 +22,20 @@ LAYOUT_TO_CICP = {
 }
 
 
+def read_cicp_wav(path):
+    channels, mask, samples = read_wav(path)
+    layout = LAYOUT_TO_CICP.get((channels, mask))
+    if layout is None:
+        raise ValueError("expected stereo PCM or supported 5.1/7.1 PCM")
+    cicp, order = layout
+    if order != tuple(range(channels)):
+        cicp_samples = array.array("f", [0.0]) * len(samples)
+        for index, source in enumerate(order):
+            cicp_samples[index::channels] = samples[source::channels]
+        samples = cicp_samples
+    return channels, cicp, samples
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("runner", type=Path, help="compiled Win64 reference executable")
@@ -54,18 +68,11 @@ def main():
         load_profile(args.profile)
         if args.profile.name.lower() != "thx_spatial.conf.json":
             raise ValueError("the original engine looks for thx_spatial.conf.json in the supplied directory")
-        channels, mask, samples = read_wav(args.input)
-        layout = LAYOUT_TO_CICP.get((channels, mask))
-        if layout is None or (channels != 2 and args.mode != 11):
+        channels, cicp, samples = read_cicp_wav(args.input)
+        if channels != 2 and args.mode != 11:
             raise ValueError("expected stereo PCM or supported 5.1/7.1 PCM for mode 11")
         if not 0 <= args.pose_block < (len(samples) // channels + args.block - 1) // args.block:
             raise ValueError("pose block must occur within the source PCM")
-        cicp, order = layout
-        if order != tuple(range(channels)):
-            cicp_samples = array.array("f", [0.0]) * len(samples)
-            for index, source in enumerate(order):
-                cicp_samples[index::channels] = samples[source::channels]
-            samples = cicp_samples
         if args.output.exists():
             raise ValueError("the output file already exists")
 

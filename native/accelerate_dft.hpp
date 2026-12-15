@@ -1,5 +1,7 @@
 #pragma once
 
+#include "hrtf.hpp"
+
 #include <Accelerate/Accelerate.h>
 
 #include <cstddef>
@@ -19,6 +21,7 @@ public:
 
     // Input and output are interleaved real and imaginary lanes, 2*bins floats.
     bool transform(std::span<const float> input, std::span<float> output) noexcept;
+    ComplexDftExecutor executor() noexcept;
 
 private:
     std::vector<float> split_;

@@ -18,6 +18,12 @@ AccelerateDft::~AccelerateDft() {
     vDSP_DFT_DestroySetup(setup_);
 }
 
+ComplexDftExecutor AccelerateDft::executor() noexcept {
+    return {this, [](void* context, std::span<const float> input, std::span<float> output) noexcept {
+        return static_cast<AccelerateDft*>(context)->transform(input, output);
+    }};
+}
+
 bool AccelerateDft::transform(std::span<const float> input, std::span<float> output) noexcept {
     if (input.size() != split_.size() || output.size() != split_.size()) return false;
     const auto bins = split_.size() / 2;

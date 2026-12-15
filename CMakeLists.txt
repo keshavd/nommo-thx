@@ -2,21 +2,21 @@ cmake_minimum_required(VERSION 3.20)
 project(thx_spatial_interop LANGUAGES CXX)
 
 add_library(thx_render_bridge native/render_bridge.cpp native/biquad.cpp
-    native/width_expansion.cpp native/crosstalk.cpp native/speaker_profile.cpp native/spectrum.cpp native/hrtf.cpp)
+    native/width_expansion.cpp native/crosstalk.cpp native/speaker_profile.cpp native/spectrum.cpp native/hrtf.cpp native/vsimpl.cpp)
 target_include_directories(thx_render_bridge PUBLIC native)
 target_compile_features(thx_render_bridge PUBLIC cxx_std_20)
 if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
-    set_source_files_properties(native/biquad.cpp native/width_expansion.cpp native/crosstalk.cpp native/spectrum.cpp native/hrtf.cpp
+    set_source_files_properties(native/biquad.cpp native/width_expansion.cpp native/crosstalk.cpp native/spectrum.cpp native/hrtf.cpp native/vsimpl.cpp
         PROPERTIES COMPILE_OPTIONS "-fno-fast-math;-ffp-contract=off")
 elseif(MSVC)
-    set_source_files_properties(native/biquad.cpp native/width_expansion.cpp native/crosstalk.cpp native/spectrum.cpp native/hrtf.cpp
+    set_source_files_properties(native/biquad.cpp native/width_expansion.cpp native/crosstalk.cpp native/spectrum.cpp native/hrtf.cpp native/vsimpl.cpp
         PROPERTIES COMPILE_OPTIONS /fp:strict)
 endif()
 
 if(APPLE)
     find_library(AUDIO_TOOLBOX AudioToolbox REQUIRED)
     find_library(ACCELERATE Accelerate REQUIRED)
-    target_sources(thx_render_bridge PRIVATE native/core_audio.cpp native/accelerate_dft.cpp)
+    target_sources(thx_render_bridge PRIVATE native/core_audio.cpp native/accelerate_dft.cpp native/vsimpl_accelerate.cpp)
     target_link_libraries(thx_render_bridge PUBLIC ${AUDIO_TOOLBOX} ${ACCELERATE})
 endif()
 

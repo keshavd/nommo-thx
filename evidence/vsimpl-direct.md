@@ -25,9 +25,7 @@ The direct probes cover indexed position changes, gain changes, and fades of zer
 
 ## Aggregate room path
 
-The direct stage has one active partition for this profile. The aggregate room source uses `0x24d540` to prepare room-dependent filters and has a 376-slot spectrum history. Its branch uses `0x248cb0` and `0x248370` to evaluate reflected paths and accumulate delayed contributions. The room path’s per-block coefficient generation and history scheduling remain open.
-
-In a 12-block CICP 12 run with noise only in the front-left lane and a pose change at block five, the original full stereo PCM was reconstructed byte for byte from the original aggregate room output plus the original direct-source contribution scaled by `0.7079457640647888` in float32. This describes that probe’s mixing and isolates the room branch for further testing. Applying a single room transfer inferred from block zero to the newest spectrum in subsequent blocks did not reproduce the aggregate result, including blocks before the pose change. A complete native mode 11 implementation still needs the room filter builder, its partition scheduling, and whole-mode pose and channel routing verification.
+In a 12-block CICP 12 run with noise only in the front-left lane and a pose change at block five, the original full stereo PCM was reconstructed byte for byte from the original aggregate room output plus the original direct-source contribution scaled by `0.7079457640647888` in float32. The [cached renderer analysis](vsimpl-cached.md) describes the recovered room scheduling and verifies the full native mix against the original PCM.
 
 ## Run the differential probe
 
