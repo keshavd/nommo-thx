@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>io.github.keshavd.nommo-thx.audio-unit</string>
+    <key>CFBundleExecutable</key>
+    <string>NommoTHX</string>
+    <key>CFBundleName</key>
+    <string>Nommo THX</string>
+    <key>CFBundlePackageType</key>
+    <string>BNDL</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>AudioComponents</key>
+    <array>
+        <dict>
+            <key>type</key>
+            <string>aufx</string>
+            <key>subtype</key>
+            <string>NmTH</string>
+            <key>manufacturer</key>
+            <string>Kshv</string>
+            <key>name</key>
+            <string>Nommo THX Project: Spatial Audio</string>
+            <key>description</key>
+            <string>Nommo Spatial Audio Interoperability</string>
+            <key>version</key>
+            <integer>256</integer>
+            <key>factoryFunction</key>
+            <string>NommoSpatialAudioUnitFactory</string>
+        </dict>
+    </array>
+</dict>
+</plist>

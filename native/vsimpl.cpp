@@ -153,6 +153,11 @@ VsImpl2019Cached::VsImpl2019Cached(const ProfileSource& profile, std::uint32_t c
 
 BlockFormat VsImpl2019Cached::format() const noexcept { return {sample_rate, block, emitters_.size()}; }
 
+std::size_t VsImpl2019Cached::maximum_tail_frames() const noexcept {
+    // The last active lag can still read a spectrum spanning two blocks.
+    return (room_.front().lag + 2) * block;
+}
+
 void VsImpl2019Cached::reset() noexcept {
     std::ranges::fill(previous_mono_, 0.0f);
     for (auto& block_spectrum : history_) std::ranges::fill(block_spectrum, 0.0f);

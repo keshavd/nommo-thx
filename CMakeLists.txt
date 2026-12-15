@@ -2,7 +2,8 @@ cmake_minimum_required(VERSION 3.20)
 project(thx_spatial_interop LANGUAGES CXX)
 
 add_library(thx_render_bridge native/render_bridge.cpp native/biquad.cpp
-    native/width_expansion.cpp native/crosstalk.cpp native/speaker_profile.cpp native/spectrum.cpp native/hrtf.cpp native/vsimpl.cpp)
+    native/width_expansion.cpp native/crosstalk.cpp native/speaker_profile.cpp native/spectrum.cpp native/hrtf.cpp
+    native/vsimpl.cpp native/vsimpl_assets.cpp)
 target_include_directories(thx_render_bridge PUBLIC native)
 target_compile_features(thx_render_bridge PUBLIC cxx_std_20)
 if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
@@ -21,6 +22,13 @@ if(APPLE)
 endif()
 
 include(CTest)
+if(APPLE AND CMAKE_SYSTEM_NAME STREQUAL "Darwin")
+    option(NOMMO_BUILD_AUDIO_UNIT "Build the Nommo THX Audio Unit component" ON)
+    if(NOMMO_BUILD_AUDIO_UNIT)
+        add_subdirectory(macos)
+    endif()
+endif()
+
 if(BUILD_TESTING)
     add_executable(render_bridge_test native/render_bridge_test.cpp)
     target_link_libraries(render_bridge_test PRIVATE thx_render_bridge)

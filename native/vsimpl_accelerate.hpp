@@ -10,6 +10,7 @@ public:
     AccelerateVsImpl2019(const ProfileSource& profile, std::uint32_t cicp);
 
     BlockFormat format() const noexcept override { return core_.format(); }
+    std::size_t maximum_tail_frames() const noexcept { return core_.maximum_tail_frames(); }
     void reset() noexcept override { core_.reset(); }
     bool process(std::span<const float* const> input, Stereo output) noexcept override {
         return core_.process(input, output);

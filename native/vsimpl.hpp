@@ -20,6 +20,7 @@ public:
                     ComplexDftExecutor forward, ComplexDftExecutor inverse);
 
     BlockFormat format() const noexcept override;
+    std::size_t maximum_tail_frames() const noexcept;
     void reset() noexcept override;
     bool process(std::span<const float* const> input, Stereo output) noexcept override;
     // Call between process blocks on the rendering thread, or while rendering is stopped.
