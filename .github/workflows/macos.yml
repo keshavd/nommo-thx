@@ -34,6 +34,22 @@ jobs:
         run: ctest --test-dir build --output-on-failure
       - name: Build package for physical Mac testing
         run: cmake --build build --target nommo_pkg
+      - name: Verify package installation and removal on Apple silicon
+        if: matrix.host == 'macos-26'
+        shell: bash
+        run: |
+          sudo installer -pkg build/NommoTHX-0.1.0-arm64.pkg -target /
+          app='/Applications/Nommo THX.app'
+          component='/Library/Audio/Plug-Ins/Components/NommoTHX.component'
+          driver='/Library/Audio/Plug-Ins/HAL/NommoTHXVirtualDevice.driver'
+          for bundle in "$app" "$component" "$driver"; do
+            /usr/bin/codesign --verify --strict "$bundle"
+          done
+          /usr/sbin/pkgutil --pkg-info io.github.keshavd.nommo-thx.pkg
+          "$app/Contents/Resources/uninstall.sh"
+          for bundle in "$app" "$component" "$driver"; do
+            test ! -e "$bundle"
+          done
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: NommoTHX-arm64-test-package-${{ matrix.host }}
