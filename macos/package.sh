@@ -37,11 +37,12 @@ for bundle in "$app_destination" "$component_destination" "$driver_destination";
     /usr/bin/codesign --verify --strict "$bundle"
 done
 
-args=()
-if [[ -n "${NOMMO_INSTALLER_IDENTITY:-}" ]]; then
-    args+=(--sign "$NOMMO_INSTALLER_IDENTITY")
-fi
 # Build a fixed-location payload. Bundle-signing inputs never include vendor profiles.
-/usr/bin/pkgbuild --root "$stage" --identifier io.github.keshavd.nommo-thx.pkg --version 0.1.0 \
-    --install-location / --ownership recommended "${args[@]}" "$output"
+set -- --root "$stage" --identifier io.github.keshavd.nommo-thx.pkg --version 0.1.0 \
+    --install-location / --ownership recommended
+if [[ -n "${NOMMO_INSTALLER_IDENTITY:-}" ]]; then
+    set -- "$@" --sign "$NOMMO_INSTALLER_IDENTITY"
+fi
+/usr/bin/pkgbuild "$@" "$output"
+test -s "$output"
 /usr/sbin/pkgutil --payload-files "$output"
