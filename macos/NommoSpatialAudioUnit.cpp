@@ -35,7 +35,8 @@ const Layout* layout_for(UInt32 channels) noexcept {
     return nullptr;
 }
 
-constexpr auto stream_flags = kAudioFormatFlagsNativeFloatPacked | kAudioFormatFlagIsNonInterleaved;
+constexpr auto stream_flags = static_cast<AudioFormatFlags>(kAudioFormatFlagsNativeFloatPacked) |
+                              kAudioFormatFlagIsNonInterleaved;
 constexpr AudioStreamBasicDescription stereo_format{
     VsImpl2019Cached::sample_rate, kAudioFormatLinearPCM, stream_flags,
     sizeof(float), 1, sizeof(float), 2, 8 * sizeof(float), 0
@@ -45,8 +46,8 @@ class NommoSpatialAudioUnit final : public ausdk::AUBase {
 public:
     explicit NommoSpatialAudioUnit(AudioComponentInstance instance) : AUBase(instance, 1, 1) {
         CreateElements();
-        GetInput(0)->SetStreamFormat(stereo_format);
-        GetOutput(0)->SetStreamFormat(stereo_format);
+        Input(0).SetStreamFormat(stereo_format);
+        Output(0).SetStreamFormat(stereo_format);
     }
 
     bool StreamFormatWritable(AudioUnitScope, AudioUnitElement) override { return !IsInitialized(); }
@@ -107,7 +108,7 @@ public:
         if (result != noErr) return result;
         // Earlier blocks can produce a room tail even when this input slice is silent.
         flags &= ~kAudioUnitRenderAction_OutputIsSilence;
-        return bridge_->render(frames, GetInput(0)->GetBufferList(), GetOutput(0)->GetBufferList());
+        return bridge_->render(frames, Input(0).GetBufferList(), Output(0).GetBufferList());
     }
 
 protected:

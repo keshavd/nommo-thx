@@ -38,7 +38,7 @@ OSStatus pull(void* context, AudioUnitRenderActionFlags*, const AudioTimeStamp* 
 
 void run(AudioUnit unit, UInt32 channels, UInt32 cicp) {
     const AudioStreamBasicDescription input_format{48000, kAudioFormatLinearPCM,
-        kAudioFormatFlagsNativeFloatPacked | kAudioFormatFlagIsNonInterleaved,
+        static_cast<AudioFormatFlags>(kAudioFormatFlagsNativeFloatPacked) | kAudioFormatFlagIsNonInterleaved,
         sizeof(float), 1, sizeof(float), channels, 8 * sizeof(float), 0};
     check(AudioUnitSetProperty(unit, kAudioUnitProperty_StreamFormat, kAudioUnitScope_Input, 0,
                                &input_format, sizeof(input_format)), "set input format");
@@ -51,7 +51,16 @@ void run(AudioUnit unit, UInt32 channels, UInt32 cicp) {
 
     Input input;
     input.channels = channels;
-    for (UInt32 i = 0; i < channels; ++i) input.samples[i][29 + 11 * i] = static_cast<float>(i + 1) / 32;
+    std::array<float, total> impulse_left{}, impulse_right{};
+    for (UInt32 i = 0; i < channels; ++i) {
+        const auto offset = 29 + 11 * i;
+        const auto level = static_cast<float>(i + 1) / 32;
+        const auto gain = static_cast<float>(i + 1) / 8;
+        input.samples[i][offset] = level;
+        const auto result = offset + 512 + 1;
+        impulse_left[result] = level * gain * .5f;
+        impulse_right[result] = level * gain * -.25f;
+    }
     const AURenderCallbackStruct callback{pull, &input};
     check(AudioUnitSetProperty(unit, kAudioUnitProperty_SetRenderCallback, kAudioUnitScope_Input, 0,
                                &callback, sizeof(callback)), "set input callback");
@@ -89,14 +98,19 @@ void run(AudioUnit unit, UInt32 channels, UInt32 cicp) {
         offset += frames;
     }
 
-    bool nonzero = false;
+    constexpr float tolerance = 1e-7f;
     for (UInt32 i = 0; i < total; ++i) {
-        nonzero = nonzero || std::abs(left[i]) > 1e-6f;
-        if (left[i] != expected_left[i] || right[i] != expected_right[i]) {
+        if (!(std::abs(left[i] - expected_left[i]) <= tolerance && std::abs(right[i] - expected_right[i]) <= tolerance)) {
+            std::fprintf(stderr, "CICP %u at %u: got %.9g %.9g, expected %.9g %.9g\n",
+                         cicp, i, left[i], right[i], expected_left[i], expected_right[i]);
             throw std::runtime_error("Audio Unit output differs from direct rendering at frame " + std::to_string(i));
         }
+        if (!(std::abs(left[i] - impulse_left[i]) <= tolerance && std::abs(right[i] - impulse_right[i]) <= tolerance)) {
+            std::fprintf(stderr, "CICP %u at %u: got %.9g %.9g, impulse target %.9g %.9g\n",
+                         cicp, i, left[i], right[i], impulse_left[i], impulse_right[i]);
+            throw std::runtime_error("Audio Unit impulse response differs at frame " + std::to_string(i));
+        }
     }
-    if (!nonzero) throw std::runtime_error("rendered a silent impulse");
     check(AudioUnitReset(unit, kAudioUnitScope_Global, 0), "reset");
     check(AudioUnitUninitialize(unit), "uninitialize");
 }

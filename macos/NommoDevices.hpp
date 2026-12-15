@@ -30,7 +30,7 @@ bool property(AudioObjectID object, AudioObjectPropertySelector selector, T& val
               AudioObjectPropertyScope scope = kAudioObjectPropertyScopeGlobal) noexcept {
     const AudioObjectPropertyAddress address{selector, scope, kAudioObjectPropertyElementMain};
     UInt32 size = sizeof(value);
-    return AudioObjectGetPropertyData(object, &address, 0, nullptr, &size, &value) == noErr &&
+    return AudioObjectGetPropertyData(object, &address, 0, nullptr, &size, &value) == kAudioHardwareNoError &&
            size == sizeof(value);
 }
 

@@ -6,6 +6,7 @@ FetchContent_MakeAvailable(AppleAudioUnitSDK)
 
 find_library(CORE_FOUNDATION CoreFoundation REQUIRED)
 find_library(CORE_AUDIO CoreAudio REQUIRED)
+find_library(FOUNDATION Foundation REQUIRED)
 find_library(IOKIT IOKit REQUIRED)
 find_library(APPKIT AppKit REQUIRED)
 find_library(SERVICE_MANAGEMENT ServiceManagement REQUIRED)
@@ -67,7 +68,7 @@ set_target_properties(nommo_settings PROPERTIES OUTPUT_NAME "Nommo THX"
     OBJCXX_STANDARD 20 OBJCXX_STANDARD_REQUIRED YES)
 target_compile_options(nommo_settings PRIVATE -fobjc-arc)
 target_link_libraries(nommo_settings PRIVATE thx_render_bridge
-    ${APPKIT} ${CORE_AUDIO} ${IOKIT} ${SERVICE_MANAGEMENT})
+    ${APPKIT} ${FOUNDATION} ${CORE_AUDIO} ${IOKIT} ${SERVICE_MANAGEMENT})
 nommo_finish_bundle(nommo_settings "${CMAKE_CURRENT_SOURCE_DIR}/AppInfo.plist")
 
 add_custom_target(nommo_pkg
