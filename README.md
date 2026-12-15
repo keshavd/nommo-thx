@@ -2,7 +2,7 @@
 
 The acceptance test is playback on macOS processed by the original THX engine with the Nommo V2 X configuration. USB device `1532:055E` identifies the target. The independent prototype is archived at `archive/independent-surround` (`0209dbb`). [Razer Nommo V2 X specifications](https://www.razer.com/gaming-speakers/razer-nommo-v2-x) · [USB device identification](https://github.com/openrazer/openrazer/issues/2758)
 
-**Status.** The original x64 THX v3.2.6.0 DLL runs offline with the generic profile through `thx::Spatial::process`. Native ARM64 reproduces modes 13, 14 and 15 with byte-identical stereo PCM on the reference probes. The VSImpl2019 HRTF renderer in mode 11 still needs a native implementation. The Core Audio bridge is prepared and awaits macOS testing. See the [native analysis and test instructions](evidence/native-spatial.md).
+**Status.** The original x64 THX v3.2.6.0 DLL runs offline with the generic profile through `thx::Spatial::process`. Native ARM64 reproduces modes 13, 14 and 15 with byte-identical stereo PCM on the reference probes. For VSImpl2019 in mode 11, the native cached HRTF direction, filter preparation, and direct-source PCM stages now match the original reference probes. The aggregate room path and whole-mode validation remain open. The Core Audio bridge is prepared and awaits macOS testing. See the [native analysis](evidence/native-spatial.md) and [direct-source tests](evidence/vsimpl-direct.md).
 
 ## Official distribution and provenance
 
