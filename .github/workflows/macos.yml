@@ -15,7 +15,11 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        host: [macos-26, macos-15-intel]
+    runs-on: ${{ matrix.host }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -26,11 +30,12 @@ jobs:
           cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_OSX_DEPLOYMENT_TARGET=14.2
           cmake --build build --parallel
       - name: Test native rendering and Audio Unit
+        if: matrix.host == 'macos-26'
         run: ctest --test-dir build --output-on-failure
       - name: Build package for physical Mac testing
         run: cmake --build build --target nommo_pkg
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: NommoTHX-arm64-test-package
+          name: NommoTHX-arm64-test-package-${{ matrix.host }}
           path: build/NommoTHX-0.1.0-arm64.pkg
           if-no-files-found: error
