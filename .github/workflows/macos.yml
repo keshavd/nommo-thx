@@ -46,6 +46,10 @@ jobs:
             /usr/bin/codesign --verify --strict "$bundle"
           done
           /usr/sbin/pkgutil --pkg-info io.github.keshavd.nommo-thx.pkg
+          if ! build/macos/virtual_device_test --probe; then
+            sudo /usr/bin/killall coreaudiod
+          fi
+          build/macos/virtual_device_test
           "$app/Contents/Resources/uninstall.sh"
           for bundle in "$app" "$component" "$driver"; do
             test ! -e "$bundle"

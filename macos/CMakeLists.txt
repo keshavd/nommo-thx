@@ -81,6 +81,9 @@ add_custom_target(nommo_pkg
 
 if(BUILD_TESTING)
     find_package(Python3 REQUIRED COMPONENTS Interpreter)
+    add_executable(virtual_device_test virtual_device_test.cpp)
+    target_compile_features(virtual_device_test PRIVATE cxx_std_20)
+    target_link_libraries(virtual_device_test PRIVATE ${CORE_AUDIO} ${CORE_FOUNDATION})
     add_executable(audio_unit_test audio_unit_test.cpp)
     target_link_libraries(audio_unit_test PRIVATE thx_render_bridge ${CORE_FOUNDATION})
     add_test(NAME audio_unit
