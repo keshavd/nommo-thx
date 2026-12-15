@@ -6,7 +6,6 @@
 #include <cmath>
 #include <fstream>
 #include <iostream>
-#include <iterator>
 #include <stdexcept>
 #include <string>
 
@@ -196,9 +195,13 @@ int compare(char** argv) {
 }
 
 std::vector<char> load_asset(const char* path) {
-    std::ifstream file(path, std::ios::binary);
-    if (!file) throw std::runtime_error("could not open VSImpl2019 asset");
-    return {std::istreambuf_iterator<char>(file), std::istreambuf_iterator<char>()};
+    std::ifstream file(path, std::ios::binary | std::ios::ate);
+    const auto bytes = file.tellg();
+    if (bytes <= 0) throw std::runtime_error("could not open nonempty VSImpl2019 asset");
+    std::vector<char> data(static_cast<std::size_t>(bytes));
+    file.seekg(0);
+    if (!file.read(data.data(), bytes)) throw std::runtime_error("could not read VSImpl2019 asset");
+    return data;
 }
 
 int render_cached(int argc, char** argv) {
