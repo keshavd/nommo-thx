@@ -8,6 +8,9 @@ jobs:
   generator:
     runs-on: windows-2025
     steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
       - name: Run the official catalog utility without a Nommo attached
         shell: pwsh
         run: |
@@ -42,4 +45,40 @@ jobs:
                   }
                   $record | ConvertTo-Json -Compress
               }
+          }
+      - name: Test the original DSP against the native port using the generated profile
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $base = Join-Path $env:RUNNER_TEMP 'thx-provisioning-audit'
+          $cabPath = Join-Path $base 'apo.cab'
+          $apo = Join-Path $base 'apo'
+          New-Item -ItemType Directory -Path $apo | Out-Null
+          Invoke-WebRequest 'https://catalog.s.download.windowsupdate.com/c/msdownload/update/driver/drvs/2024/12/3f76b085-d094-4d63-bcbc-7874ef5ff717_b46fbe7a968af1c48fd82bf2a0d3e8d909257186.cab' -OutFile $cabPath
+          if ((Get-FileHash $cabPath).Hash -ne '92a4b16c3191395cd972c8d5611cc5e7eac52aab2d518b8475aba2b0f9587d71') { throw 'APO CAB digest mismatch' }
+          & expand.exe '-F:*' $cabPath $apo
+          if ($LASTEXITCODE) { throw 'APO extraction failed' }
+          cmake -S . -B build -A x64
+          if ($LASTEXITCODE) { throw 'CMake configure failed' }
+          cmake --build build --config Release --target thx_windows_reference width_probe
+          if ($LASTEXITCODE) { throw 'Reference target build failed' }
+          python -m pip install --disable-pip-version-check pefile
+          if ($LASTEXITCODE) { throw 'Installing PE parsing dependency failed' }
+          $profile = Join-Path $base 'default/usb/1532/055E/thx_spatial.conf.json'
+          $dll = Join-Path $apo 'THXOutAPO-SSE2-v3.dll'
+          $fixturePath = Join-Path $base 'fixtures'
+          python analysis/pcm_reference.py fixtures $profile $fixturePath --channels 2
+          if ($LASTEXITCODE) { throw 'Generating PCM fixtures failed' }
+          $inputPcm = Join-Path $fixturePath 'level-and-state.wav'
+          foreach ($mode in 13,14,15) {
+              Write-Output "Nommo speaker processing mode $mode"
+              $original = Join-Path $base "original-$mode.wav"
+              $native = Join-Path $base "native-$mode.wav"
+              python analysis/windows_reference.py build/Release/thx_windows_reference.exe $dll $profile $inputPcm $original --mode $mode
+              if ($LASTEXITCODE) { throw "Original render failed for mode $mode" }
+              python analysis/width_reference.py build/Release/width_probe.exe $dll $profile $inputPcm $native --mode $mode
+              if ($LASTEXITCODE) { throw "Native render failed for mode $mode" }
+              python analysis/pcm_reference.py compare $profile $original $native --absolute 2e-7 --rms 3e-8
+              if ($LASTEXITCODE) { throw "PCM parity failed for mode $mode" }
+              Write-Output ("Byte-identical WAV: " + ((Get-FileHash $original).Hash -eq (Get-FileHash $native).Hash))
           }
