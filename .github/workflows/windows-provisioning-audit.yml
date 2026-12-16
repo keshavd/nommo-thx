@@ -1,0 +1,45 @@
+name: Original Windows Nommo configuration audit
+on:
+  push:
+    branches: [windows/provisioning-audit]
+permissions:
+  contents: read
+jobs:
+  generator:
+    runs-on: windows-2025
+    steps:
+      - name: Run the official catalog utility without a Nommo attached
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $base = Join-Path $env:RUNNER_TEMP 'thx-provisioning-audit'
+          $inputPath = Join-Path $base 'input'
+          New-Item -ItemType Directory -Path $inputPath | Out-Null
+          $cabPath = Join-Path $base 'catalog.cab'
+          Invoke-WebRequest 'https://catalog.s.download.windowsupdate.com/c/msdownload/update/driver/drvs/2024/12/e5651105-af4e-4b55-85be-e4c450cc8759_e5d96079baf33f79d4ac7da0d2da597ff4e49fbc.cab' -OutFile $cabPath
+          if ((Get-FileHash $cabPath).Hash -ne 'adb222167c142d4110c1fc01a2e320b5a891682f568f0f13ea482df6a33c72d2') { throw 'CAB digest mismatch' }
+          & expand.exe '-F:*' $cabPath $inputPath
+          if ($LASTEXITCODE) { throw 'CAB extraction failed' }
+          $exe = Join-Path $inputPath 'spatial-config-util.exe'
+          if ((Get-FileHash $exe).Hash -ne '68857a582cd3f9438f0f32f505c2df83dbea7f88eb5a7ff39c204d66f884809b') { throw 'Utility digest mismatch' }
+          # Use the vendor's documented explicit-USB selection. Capture only metadata in logs.
+          foreach ($name in 'default', 'gameaux') {
+              $output = Join-Path $base $name
+              New-Item -Path $output -ItemType Directory | Out-Null
+              $args = @('-usb', '1532055e', '-writeout', $output)
+              if ($name -eq 'gameaux') { $args += '-gameaux' }
+              & $exe @args
+              $code = $LASTEXITCODE
+              Write-Output "Generator exit code: $code"
+              if ($code) { throw 'Original configuration utility failed' }
+              foreach ($f in Get-ChildItem -LiteralPath $output -Recurse -File) {
+                  $record = @{Pass=$name;File=$f.FullName.Substring($output.Length+1);Bytes=$f.Length;Sha256=(Get-FileHash $f.FullName).Hash}
+                  if ($f.Name -eq 'thx_spatial.conf.json') {
+                      $profile = Get-Content -LiteralPath $f.FullName -Raw | ConvertFrom-Json -AsHashtable
+                      $record.DeviceName = $profile.deviceName
+                      $record.Schema = $profile.THXSignalFlowSchemaVersion
+                      $record.TopLevelKeys = @($profile.Keys)
+                  }
+                  $record | ConvertTo-Json -Compress
+              }
+          }
