@@ -120,10 +120,7 @@ std::string device_uid(AudioObjectID device) {
 
 AudioObjectID find_device(const std::string& uid) {
     if (uid.empty()) return kAudioObjectUnknown;
-    for (const auto device : audio_devices()) {
-        if (device_uid(device) == uid) return device;
-    }
-    return kAudioObjectUnknown;
+    return device_for_uid((__bridge CFStringRef)[NSString stringWithUTF8String:uid.c_str()]);
 }
 
 AudioObjectID find_nommo_output() {
@@ -192,6 +189,11 @@ PlaybackRoute::PlaybackRoute(const InputLayout& layout, AudioObjectID speaker, c
                 format.mFormatID != kAudioFormatLinearPCM || !(format.mFormatFlags & kAudioFormatFlagIsFloat) ||
                 format.mBitsPerChannel != 32) throw std::runtime_error("Core Audio did not provide the requested tap layout");
 
+            CFStringRef tap_uid_ref{};
+            if (!property(tap_, kAudioTapPropertyUID, tap_uid_ref) || !tap_uid_ref) {
+                throw std::runtime_error("Core Audio did not publish the audio tap UID");
+            }
+            NSString* tap_uid = CFBridgingRelease(tap_uid_ref);
             NSString* uid = [NSString stringWithUTF8String:speaker_uid.c_str()];
             NSDictionary* specification = @{
                 @kAudioAggregateDeviceNameKey: @"Nommo THX Playback",
@@ -199,7 +201,7 @@ PlaybackRoute::PlaybackRoute(const InputLayout& layout, AudioObjectID speaker, c
                 @kAudioAggregateDeviceIsPrivateKey: @YES,
                 @kAudioAggregateDeviceMainSubDeviceKey: uid,
                 @kAudioAggregateDeviceSubDeviceListKey: @[@{@kAudioSubDeviceUIDKey: uid}],
-                @kAudioAggregateDeviceTapListKey: @[@{@kAudioSubTapUIDKey: description.UUID.UUIDString,
+                @kAudioAggregateDeviceTapListKey: @[@{@kAudioSubTapUIDKey: tap_uid,
                     @kAudioSubTapDriftCompensationKey: @YES}],
                 @kAudioAggregateDeviceTapAutoStartKey: @NO,
             };

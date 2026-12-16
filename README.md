@@ -16,7 +16,7 @@ Microsoft Update Catalog provided original THX 3.2.6.0 v3 reference packages for
 
 The [source and hash record](evidence/sources.json) contains the resolved manifest URL, official package URLs, update IDs, and SHA-256 values. The local `artifacts/` directory holds the downloads and extracted files outside Git. The repository can reproduce its [PE inventory](evidence/pe-inventory.json) with `inspect_pe.py` and the `pefile` Python package.
 
-The 25 records on the first page of the Microsoft configuration search listed generic `THXSCU` or `THXSCU_ISST_SSP` hardware IDs. The official Nommo V2 X firmware updater `1.4.0.0_r1` is a separate device firmware bundle. Its embedded archive contains the firmware updater, firmware resources and supporting libraries. The inspected entries provided no Windows THX signal-flow profile. [Microsoft configuration search](https://www.catalog.update.microsoft.com/Search.aspx?q=THX+Spatial+Audio+Configuration) · [Razer firmware download and release notes](https://mysupport.razer.com/app/answers/detail/a_id/13037/kw/Nommo)
+All 27 records in the Microsoft configuration search listed generic `THXSCU` or `THXSCU_ISST_SSP` hardware IDs. The official Nommo V2 X firmware updater `1.4.0.0_r1` is a separate device firmware bundle. Its embedded archive contains the firmware updater, firmware resources and supporting libraries. The inspected entries provided no Windows THX signal-flow profile. [Microsoft configuration search](https://www.catalog.update.microsoft.com/Search.aspx?q=THX+Spatial+Audio+Configuration) · [Razer firmware download and release notes](https://mysupport.razer.com/app/answers/detail/a_id/13037/kw/Nommo)
 
 ## Binary and configuration findings
 

@@ -1,6 +1,7 @@
 #pragma once
 
 #include <CoreAudio/CoreAudio.h>
+#include <CoreFoundation/CoreFoundation.h>
 
 #include <array>
 #include <cstdint>
@@ -24,6 +25,17 @@ inline constexpr std::array layouts{
     InputLayout{6, 6, kAudioChannelLayoutTag_AudioUnit_5_1, "5.1", "io.github.keshavd.nommo-thx.5-1"},
     InputLayout{8, 12, kAudioChannelLayoutTag_AudioUnit_7_1, "7.1", "io.github.keshavd.nommo-thx.7-1"}
 };
+
+inline AudioObjectID device_for_uid(CFStringRef uid) noexcept {
+    AudioObjectID device = kAudioObjectUnknown;
+    if (!uid) return device;
+    const AudioObjectPropertyAddress address{kAudioHardwarePropertyTranslateUIDToDevice,
+        kAudioObjectPropertyScopeGlobal, kAudioObjectPropertyElementMain};
+    UInt32 size = sizeof(device);
+    if (AudioObjectGetPropertyData(system, &address, sizeof(uid), &uid, &size, &device) != kAudioHardwareNoError ||
+        size != sizeof(device)) return kAudioObjectUnknown;
+    return device;
+}
 
 template <typename T>
 bool property(AudioObjectID object, AudioObjectPropertySelector selector, T& value,

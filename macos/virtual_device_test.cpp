@@ -22,16 +22,10 @@ void check(OSStatus status, const char* operation) {
 }
 
 AudioObjectID find_by_uid(const char* uid) {
-    auto key = CFStringCreateWithCString(kCFAllocatorDefault, uid, kCFStringEncodingUTF8);
+    const auto key = CFStringCreateWithCString(kCFAllocatorDefault, uid, kCFStringEncodingUTF8);
     if (!key) throw std::bad_alloc();
-    AudioObjectID device = kAudioObjectUnknown;
-    AudioValueTranslation translation{&key, sizeof(key), &device, sizeof(device)};
-    const AudioObjectPropertyAddress address{kAudioHardwarePropertyTranslateUIDToDevice,
-        kAudioObjectPropertyScopeGlobal, kAudioObjectPropertyElementMain};
-    UInt32 size = sizeof(translation);
-    const auto result = AudioObjectGetPropertyData(nommo::system, &address, 0, nullptr, &size, &translation);
+    const auto device = nommo::device_for_uid(key);
     CFRelease(key);
-    check(result, "Translate device UID");
     return device;
 }
 
